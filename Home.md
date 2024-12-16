@@ -3,8 +3,8 @@
 We are glad to see you again on the Captain's bridge. Let's look at how everything works here.
 
 * [Getting started](https://google.com)
-* [The sources](https://google.com)
-    * [Jira](https://example.com)
+* The sources
+    * [Jira](https://github.com/panaetov/captain-bridge/wiki/Jira)
     * [Gitlab](https://example.com)
     * [Github](https://example.com)
 * [Metrics](https://example.com)
