@@ -2,7 +2,7 @@
 
 We are glad to see you again on the Captain's bridge. Let's look at how everything works here.
 
-* [Getting started](https://google.com)
+* [Getting started](https://github.com/panaetov/captain-bridge/wiki/Getting-started)
 * [Data sources](https://github.com/panaetov/captain-bridge/wiki/Sources)
     * [Jira](https://github.com/panaetov/captain-bridge/wiki/Jira)
     * [Gitlab](https://example.com)
