@@ -3,5 +3,10 @@
 We are glad to see you again on the Captain's bridge. Let's look at how everything works here.
 
 * [Getting started](https://google.com)
-* [The basics](https://google.com)
-*
+* [The sources](https://google.com)
+    * [Jira](https://example.com)
+    * [Gitlab](https://example.com)
+    * [Github](https://example.com)
+* [Metrics](https://example.com)
+* [Dashboards](https://example.com)
+* [Planning](https://example.com)
