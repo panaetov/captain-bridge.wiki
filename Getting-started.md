@@ -21,3 +21,9 @@ Periodic job that collects and normalizes data from data sources. Normalized dat
 
 ### Planning Periodic Job
 Periodic job that is used for planning feature.
+
+
+# Installation
+
+## docker-compose
+
