@@ -10,10 +10,10 @@ Captain Bridge is a tool for building metrics about performance of your team usi
 
 ![](https://storage.yandexcloud.net/captain-bridge/architecture.png)
 
-### Captain Bridge Front
+### Web Front
 Web frontend of the service.
 
-### Captain Bridge Front
+### Server
 Backend of the service.
 
 ### Index Periodic Job
