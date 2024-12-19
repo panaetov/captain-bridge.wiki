@@ -8,7 +8,7 @@ Captain Bridge is a tool for building metrics about performance of your team usi
 
 # Architecture
 
-![](https://storage.yandexcloud.net/captain-bridge/architecture.png)
+![](https://storage.yandexcloud.net/captain-bridge/architecture_2.png)
 
 ### Web Front
 Web frontend of the service.
