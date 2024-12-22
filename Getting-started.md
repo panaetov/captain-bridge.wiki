@@ -24,3 +24,56 @@ Periodic job that is used for planning feature.
 
 ## docker-compose
 
+
+```
+version: '3'
+services:
+  mongo:
+    image: mongo:7.0-jammy
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=dbuser
+      - MONGO_INITDB_ROOT_PASSWORD=dbpassword
+    ports:
+      - '27017:27017'
+    volumes:
+      - ./data:/data/db
+
+  migrations:
+    image: cryptolynx/captain-bridge:latest
+    command: migrate
+    depends_on:
+      - mongo
+
+    environment:
+      - SERVICE_DB_DSN=mongodb://dbuser:dbpassword@mongo:27017
+      - SERVICE_DB_NAME=db1
+      - SERVICE_DB_CAFILE=
+      - SERVICE_DB_CAFILE_URL=
+      - SERVICE_BASIC_URL="http://server:8000"
+      - SERVICE_LOG_LEVEL=INFO
+
+    stdin_open: true
+    tty: true
+
+  server:
+    image: cryptolynx/captain-bridge:latest
+    command: server
+    depends_on:
+      - migrations
+
+    ports:
+      - "8000:8000"
+
+    environment:
+      - SERVICE_SERVER_PORT=8000
+      - SERVICE_DB_DSN=mongodb://dbuser:dbpassword@mongo:27017
+      - SERVICE_DB_NAME=db1
+      - SERVICE_DB_CAFILE=
+      - SERVICE_DB_CAFILE_URL=
+      - SERVICE_BASIC_URL="http://server:8000"
+      - SERVICE_LOG_LEVEL=INFO
+
+    stdin_open: true
+    tty: true
+```
+Then open http://localhost:8000 in your favourite browser.
