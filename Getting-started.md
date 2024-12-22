@@ -2,9 +2,9 @@
 
 Captain Bridge is a tool for building metrics about performance of your team using data of Jira, Git and many other sources. To make it possible Captain Bridge
 
-* collects data of sources into its database with periodic jobs,
-* provides a query constructor,
-* provides charts presenting results of queries.
+* collects data of sources into its database with purpose-built periodic jobs,
+* provides a query costructor over collected data,
+* provides charts presenting results of saved queries.
 
 # Architecture
 
