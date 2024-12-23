@@ -75,5 +75,39 @@ services:
 
     stdin_open: true
     tty: true
+
+  index-jira-job:
+    image: cryptolynx/captain-bridge:latest
+    command: index_jira
+    depends_on:
+      - migrations
+
+    environment:
+      - SERVICE_DB_DSN=mongodb://dbuser:dbpassword@mongo:27017
+      - SERVICE_DB_NAME=db1
+      - SERVICE_DB_CAFILE=
+      - SERVICE_DB_CAFILE_URL=
+      - SERVICE_BASIC_URL="http://server:8000"
+      - SERVICE_LOG_LEVEL=INFO
+
+    stdin_open: true
+    tty: true
+
+  planning-job:
+    image: cryptolynx/captain-bridge:latest
+    command: actualize_plannings
+    depends_on:
+      - migrations
+
+    environment:
+      - SERVICE_DB_DSN=mongodb://dbuser:dbpassword@mongo:27017
+      - SERVICE_DB_NAME=db1
+      - SERVICE_DB_CAFILE=
+      - SERVICE_DB_CAFILE_URL=
+      - SERVICE_BASIC_URL="http://server:8000"
+      - SERVICE_LOG_LEVEL=INFO
+
+    stdin_open: true
+    tty: true
 ```
 Then open http://localhost:8000 in your favourite browser.
