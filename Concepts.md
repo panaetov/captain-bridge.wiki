@@ -8,3 +8,8 @@ Now having this data source you may indexify it which means to get all new data 
 
 # Where you can use your data?
 ### Metrics
+Metrics are 
+
+### Dashboards
+
+### Planning
