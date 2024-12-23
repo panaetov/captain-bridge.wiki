@@ -1,1 +1,1 @@
-TBD
+Jira Data Source is dataset based on information from <a href='https://www.atlassian.com/software/jira'>Attlassian Jira</a>
