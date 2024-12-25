@@ -11,5 +11,6 @@ Now having this data source you may [indexify](https://github.com/panaetov/capta
 Metrics is a tool for writing custom requests to data base which was formed during the process of indexing. Custom requests can be made using Mongo or Python and permit to collect and interprete any data you need and represent it the way you need. The result of such request is ready to be represented on [Dashboards](https://github.com/panaetov/captain-bridge/wiki/Dashboards) or to be used in [Plannings](https://github.com/panaetov/captain-bridge/wiki/Plannings).
 
 ### Dashboards
+Dashboards is a tool to see your [metric](https://github.com/panaetov/captain-bridge/wiki/Metrics) results on Gant diagram, table or timeseries depending on how each metric was formed.
 
 ### Planning
