@@ -12,3 +12,5 @@ After choosing metric you will see the list of [Variables] this metric has. You 
 
 Also you can change the default interval of dates in which you want to see the result.
 
+Step is an obligatory variable, but it works only for timeseries. Step means distance on the time axis. You should indicate its value in format like 7d (means 7 days), 5m (means 5 month) etc.
+
