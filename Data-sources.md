@@ -7,7 +7,7 @@ Indexing is a process made by Captain Bridge. During indexing Captain Bridge fet
 Indexing will happen periodically after configuration of connection to Jira is finished or you can start indexing any time using buttons in interface.
 
 
-[Example of adding data source](https://github.com/panaetov/captain-bridge/wiki/Jira)
+# [Example of adding data source](https://github.com/panaetov/captain-bridge/wiki/Jira)
 
  
  
