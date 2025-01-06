@@ -14,8 +14,8 @@ Projects: name of all projects you want Captain Bridge to collect to. Write them
 
 Custom fields:
 
-Indexing tatus:
+Indexing tatus is an automatic field.
 
-Indexed at:
+Indexed at is an automatic field.
 
 Don't forget to save changes before exit.
