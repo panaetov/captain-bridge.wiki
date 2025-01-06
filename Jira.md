@@ -1,7 +1,17 @@
 Jira Data Source is dataset based on information from <a href='https://www.atlassian.com/software/jira'>Attlassian Jira</a>.
 
-# Indexing
+To add new Jira account as a new data source enter Data Sources and choose Jira, then create.
 
-Indexing is a process made by Captain Bridge. During indexing Captain Bridge fetches data of issues and sprints from your instance of Jira, then normalizes it and saves to Mongo database, so you can query data in metrics.
+Internal ID is an automatic field. Name: custom text field. URL: add URL of your data source.
 
-Indexing will happen periodically after configuration of connection to Jira is finished or you can start indexing any time using buttons in interface.
+Authentication method: choose one from the list. Login + Password or Personal token are those which you use to enter directly to your data source. Captain Bridge will use them to enter and collect data from the source.
+
+Projects: name of all projects you want Captain Bridge to collect to. Write them down in format equal to how the names of projects are written in data source, one project name per line.
+
+Custom fields:
+
+Indexing tatus:
+
+Indexed at:
+
+Don't forget to save changes before exit.
