@@ -2,7 +2,11 @@ Jira Data Source is dataset based on information from <a href='https://www.atlas
 
 To add new Jira account as a new data source enter Data Sources and choose Jira, then create.
 
-Internal ID is an automatic field. Name: custom text field. URL: add URL of your data source.
+Internal ID is an automatic field. 
+
+Name: custom text field. 
+
+URL: add URL of your data source.
 
 Authentication method: choose one from the list. Login + Password or Personal token are those which you use to enter directly to your data source. Captain Bridge will use them to enter and collect data from the source.
 
