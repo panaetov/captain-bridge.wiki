@@ -1,11 +1,17 @@
-To start working with Capitain Bridge client needs to use data from [data sources](#data-sources) which will be represented in metrics, dashboards and planning. 
+
 # Data sources
-In Data sources choose a source you need:
-![](https://storage.yandexcloud.net/captain-bridge/sources-1.png) 
+Capitain Bridge fetches data from various data sources and normalizes it, so you can use it in metrics, dashboards and planning.
 
-Fill in form and save. More about this process you may read in [Jira](https://github.com/panaetov/captain-bridge/wiki/Jira).
-Now having this data source you may [indexify](https://github.com/panaetov/captain-bridge/wiki/Jira#indexing) it which means to get all new data and changes from chosen data source to your Capitain bridge for further interpretation.
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/sources-1.png)
 
+More about confuration of different data sources you may read in specific sections:
+
+* [Jira](https://github.com/panaetov/captain-bridge/wiki/Jira)
+* Github (TBD)
+* Telegram (TBD)
+
+After configuration is finished Captain Bridge starts to [indexify](https://github.com/panaetov/captain-bridge/wiki/Jira#indexing) sources periodically. Indexing means that all new data will be fetched, normalized and prepared for further interpretation.
+  
 # Where you can use your data?
 ### Metrics
 Metrics is a tool for writing custom requests to data base which was formed during the process of indexing. Custom requests can be made using Mongo or Python and permit to collect and interprete any data you need and represent it the way you need. The result of such request is ready to be represented on [Dashboards](https://github.com/panaetov/captain-bridge/wiki/Dashboards) or to be used in [Plannings](https://github.com/panaetov/captain-bridge/wiki/Plannings).
