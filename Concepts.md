@@ -18,6 +18,8 @@ Metrics is a tool for writing custom requests to indexed data which was formed d
 * Python script,
 * HTTP RPC to user's url.
 
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-1.png)
+
 It allows users to transform normalized data representing it the way you need. The result of such request is ready to be represented on [Dashboards](https://github.com/panaetov/captain-bridge/wiki/Dashboards) or to be used in [Plannings](https://github.com/panaetov/captain-bridge/wiki/Plannings).
 
 # Dashboards
