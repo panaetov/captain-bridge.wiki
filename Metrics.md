@@ -26,5 +26,8 @@ Name can contain any symbols, but we recommend dividing parts of the name using 
 
 
 #### Variables
+Variables are input parameters of request. You can read their values inside metric queries and make your metrics reusable for different input values.
 
+Variables allow you to create more interactive and dynamic metrics. Instead of hard-coding things like server, application, and sensor names in your metric queries, you can use variables in their place.
 
+Variables are displayed as dropdown lists at the top of the dashboard containing metric. These dropdowns make it easy to change the data being displayed in your dashboard.
