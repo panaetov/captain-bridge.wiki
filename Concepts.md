@@ -28,4 +28,7 @@ Dashboards is a tool for presentation your [metric](https://github.com/panaetov/
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-1.png)
 
 # Planning
-Planning is a tool which shows when assigned issues will be finished and plan workload of your team. To work with Planning you need to indicate how to calculate size of issues and velocities of your employees. The tool will calculate durations of assigned issues and render it on the calendar, taking into account weekends and days off. Also, the tool will inform you about days of overdue.
+Planning is a tool which shows when assigned issues will be finished so you can plan workload of your team. Planning requires you to indicate how to calculate size of issues and velocities of your employees. The tool automatically calculates durations of assigned issues and renders it on the calendar, taking into account weekends and days off. Also, the tool will inform you about overdue issues.
+
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/planning-1.png)
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/planning-2.png)
