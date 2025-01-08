@@ -7,6 +7,8 @@ After this metric is ready open Plannings tool and press "create".
 
 Name: custom text field.
 
+Velocity metric: choose your previously created metric which gives you the list of employees you will see in this particular planning and counts velocity of each employee.
+
 Velocity period: 
 
 Issue size field:
@@ -14,5 +16,10 @@ Issue size field:
 Default issue size:
 
 Terminal state: the name of state which Captains Bridge will collect from data source during indexing process and interpret as a signal to mark a task as done and stop its execution time.  
+
+Assigned issues: after choosing the velocity metric the list of employees from it will be reflected in this section. To each employee you may add tasks which will form a timeline. You can add new tasks, delete them and change places. Each task has such parameters as 
+Key, data source name, status, shirt summary, size, expected finish days amount, overdue (if any), time spent in percents. 
+
+
 
 
