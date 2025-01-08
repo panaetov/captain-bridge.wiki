@@ -24,6 +24,6 @@ Gant: all your assigned issues schema you'll see on calendar as Gant. You can wi
 
 Velocities: it is an additional tab to see the velocities of employees as a table.
 
-Day-offs: here you can add and remove personal days-off of each employee which will be reflected in calendar and affect expected time limits of tasks.
+Day-offs: here you can add and remove personal days-off of each employee or all of them in scope which will be reflected in calendar and affect expected time limits of tasks.
 
-
+Don't forget to save your planning before exit.
