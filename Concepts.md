@@ -12,12 +12,16 @@ More about confuration of different data sources you may read in specific sectio
 
 After configuration is finished Captain Bridge starts to [indexify](https://github.com/panaetov/captain-bridge/wiki/Jira#indexing) sources periodically. Indexing means that all new data will be fetched, normalized and prepared for further interpretation.
   
-# Where you can use your data?
-### Metrics
-Metrics is a tool for writing custom requests to data base which was formed during the process of indexing. Custom requests can be made using Mongo or Python and permit to collect and interprete any data you need and represent it the way you need. The result of such request is ready to be represented on [Dashboards](https://github.com/panaetov/captain-bridge/wiki/Dashboards) or to be used in [Plannings](https://github.com/panaetov/captain-bridge/wiki/Plannings).
+# Metrics
+Metrics is a tool for writing custom requests to indexed data which was formed during the process of indexing. Custom requests can be made using
+* Mongo query syntax,
+* Python script,
+* HTTP RPC to user's url.
 
-### Dashboards
-Dashboards is a tool to see your [metric](https://github.com/panaetov/captain-bridge/wiki/Metrics) results on a Gant diagram, table or timeseries depending on how each metric was formed. Read more about [dashboards](https://github.com/panaetov/captain-bridge/wiki/Dashboards).
+It allows users to transform normalized data representing it the way you need. The result of such request is ready to be represented on [Dashboards](https://github.com/panaetov/captain-bridge/wiki/Dashboards) or to be used in [Plannings](https://github.com/panaetov/captain-bridge/wiki/Plannings).
 
-### Planning
-Capitan Bridge allows making your own tasks planning among employees and see them in calendar distributed by days. You can indicate issue size and velocities of employees and allow [plannings](https://github.com/panaetov/captain-bridge/wiki/Plannings) tool to count length of each task in the line, supposed finish day considering weekends and days off, as well as to inform you about days of overdue.
+# Dashboards
+Dashboards is a tool for presentation your [metric](https://github.com/panaetov/captain-bridge/wiki/Metrics)'s results in the form of diagram or table. Read more about [dashboards](https://github.com/panaetov/captain-bridge/wiki/Dashboards).
+
+# Planning
+Planning is a tool which shows when assigned issues will be finished and plan workload of your team. To work with Planning you need to indicate how to calculate size of issues and velocities of your employees. The tool will calculate durations of assigned issues and render it on the calendar, taking into account weekends and days off. Also, the tool will inform you about days of overdue.
