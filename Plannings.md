@@ -22,6 +22,8 @@ Key, data source name, status, shirt summary, size, expected finish days amount 
 
 Gant: all your assigned issues schema you'll see on calendar as Gant. You can widen seen period by adding + 2 weeks before or after and then scroll it back and forward. 
 
+Velocities: it is an additional tab to see the velocities of employees as a table.
 
+Day-offs: here you can add and remove personal days-off of each employee which will be reflected in calendar and affect expected time limits of tasks.
 
 
