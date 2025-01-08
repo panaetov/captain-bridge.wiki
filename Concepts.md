@@ -25,5 +25,7 @@ It allows users to transform normalized data representing it the way you need. T
 # Dashboards
 Dashboards is a tool for presentation your [metric](https://github.com/panaetov/captain-bridge/wiki/Metrics)'s results in the form of diagram or table. Read more about [dashboards](https://github.com/panaetov/captain-bridge/wiki/Dashboards).
 
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-1.png)
+
 # Planning
 Planning is a tool which shows when assigned issues will be finished and plan workload of your team. To work with Planning you need to indicate how to calculate size of issues and velocities of your employees. The tool will calculate durations of assigned issues and render it on the calendar, taking into account weekends and days off. Also, the tool will inform you about days of overdue.
