@@ -4,7 +4,8 @@ After creating [metrics](https://github.com/panaetov/captain-bridge/wiki/Metrics
 * ### timeseries 
 depending on how each metric was formed. 
 
-To create dashboard choose name (custom text field). You may save your dashboard after this step or continue editing. You will have possibility to make any changes any time.
+### How to create.
+Choose name (custom text field). You may save your dashboard after this step or continue editing. You will have possibility to make any changes any time.
 
 In "datetime_from" and "datetime_to" you can change the default interval of dates in which you want to see the result.
 
