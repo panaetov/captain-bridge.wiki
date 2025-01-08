@@ -20,7 +20,7 @@ Metrics is a tool for writing custom requests to indexed data which was formed d
 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-1.png)
 
-It allows users to transform normalized data representing it the way you need. The result of such request is ready to be represented on [Dashboards](https://github.com/panaetov/captain-bridge/wiki/Dashboards) or to be used in [Plannings](https://github.com/panaetov/captain-bridge/wiki/Plannings).
+It allows you to transform normalized data representing it the way you need. The result of such request is ready to be represented on [Dashboards](https://github.com/panaetov/captain-bridge/wiki/Dashboards) or to be used in [Plannings](https://github.com/panaetov/captain-bridge/wiki/Plannings). Read more about [metrics](https://github.com/panaetov/captain-bridge/wiki/Metrics).
 
 # Dashboards
 Dashboards is a tool for presentation your [metric](https://github.com/panaetov/captain-bridge/wiki/Metrics)'s results in the form of diagram or table. Read more about [dashboards](https://github.com/panaetov/captain-bridge/wiki/Dashboards).
