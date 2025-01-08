@@ -35,3 +35,13 @@ Variables are displayed as dropdown lists at the top of the dashboard containing
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-10.png)
 
 Metric can have any number of variables. Initially it has two preset variables `datetime_from` and `datetime_to` which will be automatically set to chosen dates if metrics is used on dashboard.
+
+#### Stages
+Calculation of request can be splited to several stages similar to how the aggregation works in mongo ([Aggregation Operations](https://www.mongodb.com/docs/current/aggregation/)).
+
+Every stage has a name. Stage accepts arbitrary number of input datasets and transforms them to one result dataset.
+
+One of stages must be marked as terminal. Output dataset of terminal stage is a result of metric.
+ 
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/stages-principle-2.png)
+
