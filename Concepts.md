@@ -11,9 +11,6 @@ More about confuration of different data sources you may read in specific sectio
 * Telegram (TBD)
 
 After configuration is finished Captain Bridge starts to [indexify](https://github.com/panaetov/captain-bridge/wiki/Jira#indexing) sources periodically. Indexing means that all new data will be fetched, normalized and prepared for further interpretation.
-
-# Indexing
-TBD
   
 # Metrics
 Metrics is a tool for writing custom requests to indexed data which was formed during the process of indexing. Custom requests can be made using
