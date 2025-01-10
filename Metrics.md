@@ -57,18 +57,73 @@ Input can be
 
 ### Action type
 Action type specify what operation will be applied to input datasets. Action type can be:
-* **query**
 
-Stage will apply mongo query to input dataset.
+#### **query**
 
-Remember: if you use action type `query`, then you can specify only one input, otherwise system does not give any  guarantees to what input query will be applied.
+Stage will apply mongo [aggregation pipeline](https://www.mongodb.com/docs/current/core/aggregation-pipeline/) to input dataset. 
+
+In example bellow stage will filter all issues created during chosen period:
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-12.png)
+**Remember**: if you use action type `query`, then you can specify only one input, otherwise system does not give any  guarantees to what input query will be applied.
 
 
-* **rpc**
+#### **rpc**
 
 Stage will call specified URL sending input datasets and interpreting response as a resulted dataset.
 
+In example bellow stage will send all filtered issues from previous stage to endpoint using HTTP
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-13.png)
 
-* **python**
+Openapi specification of endpoint:
 
-Stage will run python code where you can access inputs and global variable INPUTS.
+```
+openapi: 3.0.0
+info:
+  title: RPC action specification
+  version: 1.0.0
+paths:
+  /your-plugin-path:
+    post:
+      summary: 
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Body'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+components:
+  schemas:
+    Body:
+      properties:
+        inputs:
+          type: object
+          title: Inputs
+        variables:
+          type: object
+          title: Variables
+        datetime_from:
+          type: string
+          format: date-time
+          title: Datetime From
+        datetime_to:
+          type: string
+          format: date-time
+          title: Datetime To
+      type: object
+      required:
+        - inputs
+        - variables
+        - datetime_from
+        - datetime_to
+      title: Body
+```
+
+#### **python**
+
+Stage will run python code. Input datasets can be accessed via global variable INPUTS.
