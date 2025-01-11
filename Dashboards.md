@@ -8,7 +8,7 @@ Go to _**Dashboards**_ section in the main menu.
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-0.png)
 
 # How to create
-Click on button Create above the list of existing dashboards.
+Click button Create above the list of existing dashboards.
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-2.png)
 
 After that the form of new dashboard will be opened. You need to fill it properly setting the following fields and sections:
