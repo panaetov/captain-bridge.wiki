@@ -7,7 +7,7 @@ Go to _**Dashboards**_ section in the main menu.
 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-0.png)
 
-# How to create.
+# How to create
 Click on button Create above the list of existing dashboards.
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-2.png)
 
@@ -28,15 +28,21 @@ Name can contain any symbols, but we recommend dividing parts of the name using 
 In this section you can add and configure presentation view of metrics. 
 
 #### Variables
-In this section
+In this section you can specify values for [variables](https://github.com/panaetov/captain-bridge/wiki/Metrics#variables) of metrics added to dashboard. List of variables contains variables of all added metrics. Every dashboard has at least 3 required variables:
 
-"Datetime_from" and "datetime_to": you can change the default interval of dates in which you want to see the result.
+`datetime_from, datetime_to`
+
+Defines an interval of dates in which you want to see the result.
+
+`step`
+
+It is an obligatory variable, but it works only for timeseries. Step means distance on the time axis. You should indicate its value in format like 7d (means 7 days), 5m (means 5 month) etc.
+
 
 Add metics: You should choose the metric which results you want to see on dashboard. You also may remove it any time and add more metrics. If you add more metrics, they will be added to the list, scroll it up and down to see all metrics you've added. 
 One metric also can be used in different dashboards.
 
 After choosing metric you will see the list of [Variables] this metric has. You can put in values of variables. All variables of all metrics used in one dashboard together form one list of variables which makes it easier to find them and edit.
 
-Step: it is an obligatory variable, but it works only for timeseries. Step means distance on the time axis. You should indicate its value in format like 7d (means 7 days), 5m (means 5 month) etc.
 
 Don't forget to save your metric before leaving the creation form.
