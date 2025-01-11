@@ -133,3 +133,5 @@ Stage will run python code. Input datasets can be accessed via global variable I
 Button "Show result of this stage" prints logs and result of opened stage so you can debug your request. 
 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-15.png)
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-17.png)
+
