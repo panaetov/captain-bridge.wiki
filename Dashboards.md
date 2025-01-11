@@ -45,11 +45,15 @@ It is an obligatory variable, but it works only for timeseries. Step means dista
 Click on button "Add metric".
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-10.png)
 
-After this choose your favourite metric using opened dialog window.
+Choose your favourite metric using opened dialog window.
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-11.png)
 
 You've done it!
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-13.png)
+
+#### Refreshing charts and tables.
+Click on button "Refresh".
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-14.png)
 
 Add metics: You should choose the metric which results you want to see on dashboard. You also may remove it any time and add more metrics. If you add more metrics, they will be added to the list, scroll it up and down to see all metrics you've added. 
 One metric also can be used in different dashboards.
