@@ -22,8 +22,6 @@ Name can contain any symbols, but we recommend dividing parts of the name using 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-7.png)
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-8.png)
 
-
-
 ## Metrics
 In this section you can add and configure presentation view of metrics. 
 
@@ -41,6 +39,9 @@ It is an obligatory variable, but it works only for timeseries. Step means dista
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-9.png)
 
 #### Adding metrics
+You should choose the metric which results you want to see on dashboard. You also may remove it any time and add more metrics. If you add more metrics, they will be added to the list, scroll it up and down to see all metrics you've added. 
+One metric also can be used in different dashboards.
+After choosing metric its variables will be automatically added to the list of [Variables](#variables). You can put in values of variables. All variables of all metrics used in one dashboard form one flat list.
 
 Click on button "Add metric".
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-10.png)
@@ -51,14 +52,23 @@ Choose your favourite metric using opened dialog window.
 You've done it!
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-13.png)
 
-#### Refreshing charts and tables.
-Click on button "Refresh".
+#### Refreshing
+To rerender all charts and tables in the dashboard you need to manually click on the button "Refresh".
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-14.png)
 
-Add metics: You should choose the metric which results you want to see on dashboard. You also may remove it any time and add more metrics. If you add more metrics, they will be added to the list, scroll it up and down to see all metrics you've added. 
-One metric also can be used in different dashboards.
+#### Change presentation view
+At the moment metric's result may be presented in form of timeseries chart or table.
 
-After choosing metric you will see the list of [Variables] this metric has. You can put in values of variables. All variables of all metrics used in one dashboard together form one list of variables which makes it easier to find them and edit.
-
-
-Don't forget to save your metric before leaving the creation form.
+Timeseries chart requires for metric's result to be an array of dictionaries with required keys "label" and "value" where values can be only numbers. For instance,
+```
+[
+    {
+        "label": "Employee Andrei",
+        "value": 10
+    },
+    {
+        "label": "Employee Vasily",
+        "value": 1
+    }
+]
+```
