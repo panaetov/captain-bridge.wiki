@@ -127,3 +127,5 @@ components:
 #### **python**
 
 Stage will run python code. Input datasets can be accessed via global variable INPUTS.
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-14.png)
+
