@@ -1,13 +1,13 @@
 # What is Captain Bridge?
 
 Captain Bridge is a tool for building metrics about performance of your team using data of Jira, Git and many other sources. 
-Additional function is planning backlog for each employee based on personal employee performance and task value. 
+Additional function is planning backlog for each employee based on personal employee performance and task sizes. 
 To make all this possible Captain Bridge does next:
 
 * collects data of sources into its database with purpose-built periodic jobs,
 * provides a query costructor over collected data,
 * provides charts presenting results of saved queries,
-* provides dashboard for issues backlog for each employee.
+* provides planning tool predicting when issues will be finished.
 
 # Architecture
 
