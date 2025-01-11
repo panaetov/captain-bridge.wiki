@@ -25,7 +25,7 @@ Name can contain any symbols, but we recommend dividing parts of the name using 
 ## Metrics
 In this section you can add and configure presentation view of metrics. 
 
-#### Variables
+#### Defining variables
 In this section you can specify values for [variables](https://github.com/panaetov/captain-bridge/wiki/Metrics#variables) of metrics added to dashboard. List of variables contains variables of all added metrics. Every dashboard has at least 3 required variables:
 
 * `datetime_from and datetime_to`
@@ -56,7 +56,7 @@ You've done it!
 To rerender all charts and tables in the dashboard you need to manually click on the button "Refresh".
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-14.png)
 
-#### Change presentation view
+#### Switching between chart and table
 
 At the moment metric's result may be presented in form of timeseries chart or table.
 You can switch way of presentation by changing value of dropdown "Metric type".
