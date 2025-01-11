@@ -30,14 +30,26 @@ In this section you can add and configure presentation view of metrics.
 #### Variables
 In this section you can specify values for [variables](https://github.com/panaetov/captain-bridge/wiki/Metrics#variables) of metrics added to dashboard. List of variables contains variables of all added metrics. Every dashboard has at least 3 required variables:
 
-`datetime_from, datetime_to`
+* `datetime_from and datetime_to`
 
-Defines an interval of dates in which you want to see the result.
+Define an interval of dates in which you want to see the result.
 
-`step`
+* `step`
 
 It is an obligatory variable, but it works only for timeseries. Step means distance on the time axis. You should indicate its value in format like 7d (means 7 days), 5m (means 5 month) etc.
 
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-9.png)
+
+#### Adding metrics
+
+Click on button "Add metric".
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-10.png)
+
+After this choose your favourite metric using opened dialog window.
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-11.png)
+
+You've done it!
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-13.png)
 
 Add metics: You should choose the metric which results you want to see on dashboard. You also may remove it any time and add more metrics. If you add more metrics, they will be added to the list, scroll it up and down to see all metrics you've added. 
 One metric also can be used in different dashboards.
