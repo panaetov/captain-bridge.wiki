@@ -41,7 +41,7 @@ It is an obligatory variable, but it works only for timeseries. Step means dista
 #### Adding metrics
 You should choose the metric which results you want to see on dashboard. You also may remove it any time and add more metrics. If you add more metrics, they will be added to the list, scroll it up and down to see all metrics you've added. 
 One metric also can be used in different dashboards.
-After choosing metric its variables will be automatically added to the list of [Variables](#variables). You can put in values of variables. All variables of all metrics used in one dashboard form one flat list.
+After choosing metric its variables will be automatically added to the list of [Variables](#variables).
 
 Click on button "Add metric".
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-10.png)
@@ -57,9 +57,15 @@ To rerender all charts and tables in the dashboard you need to manually click on
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-14.png)
 
 #### Change presentation view
-At the moment metric's result may be presented in form of timeseries chart or table.
 
-Timeseries chart requires for metric's result to be an array of dictionaries with required keys "label" and "value" where values can be only numbers. For instance,
+At the moment metric's result may be presented in form of timeseries chart or table.
+You can switch way of presentation by changing value of dropdown "Metric type".
+
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboard-15.png)
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboard-16.png)
+
+Table presentation does not require specific format for metric's result.
+At the same time timeseries chart requires for metric's result to be an array of dictionaries with at least two keys "label" and "value" where "values" are required to be numbers. Example of valid metric's result which can be represented on timeseries chart:
 ```
 [
     {
