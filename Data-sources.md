@@ -1,13 +1,16 @@
-Data sources are those from where you take your data to form metrics, dashboards and plannings in Captain Bridge.
-Data taken from them forms a new data base, Mongo. Any changes in data source are collected periodically by function named "Indexing, while any operations over this data base don't affect original data source.
+Data sources are services which data can be used for metrics of your team performance.
 
-# Indexing. 
-Indexing is a process made by Captain Bridge. During indexing Captain Bridge fetches data of issues and sprints from your instance of Jira, then normalizes it and saves to Mongo database, so you can query data in metrics.
+At the moment Captain Bridge can aggregate data from the following services:
+* [Atlassian Jira](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira)
+* [Gitlab](https://github.com/panaetov/captain-bridge/wiki/Gitlab)
+* [Github](https://github.com/panaetov/captain-bridge/wiki/Github)
+* [Telegram](https://github.com/panaetov/captain-bridge/wiki/Telegram)
 
-Indexing will happen periodically after configuration of connection to Jira is finished or you can start indexing any time using buttons in interface.
+# Indexing
+Captain Bridge works with its own copy of data. Operations over indexed data made in Captain Bridge don't affect original data source.
+For this, it periodically fetches data from data sources, normalizes it and saves to Mongo database. This procedure is named "indexing". 
+Structure of indexed data is [here](https://github.com/panaetov/captain-bridge/wiki/Indexed-data).
 
-
-# [Example of adding data source](https://github.com/panaetov/captain-bridge/wiki/Jira)
-
+Also, you can trigger indexing manually any moment clicking appropriate buttons of interface.
  
  
