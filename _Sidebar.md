@@ -2,6 +2,9 @@
 * [Concepts](https://github.com/panaetov/captain-bridge/wiki/Concepts)
 * [Indexing](https://github.com/panaetov/captain-bridge/wiki/Indexing)
     * [Indexed Data](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data)
+        * [Jira sprints](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_sprints_public)
+        * [Jira issues](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_issues_public)
+
 * [Data sources](https://github.com/panaetov/captain-bridge/wiki/Data-sources)
     * [Atlassian Jira](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira)
     * [Gitlab](https://github.com/panaetov/captain-bridge/wiki/Gitlab)
