@@ -3,26 +3,57 @@
 ## Collections
 
 ### datasource_jira_sprints_public
-Stores information about sprints in JIRA.
+Stores information about sprints of Atlassian JIRA.
 
-| Key    | Type | Default | Description|
-| -------- | ------- |---- |-|
-| internal_id  | string | | Unique identifier of sprint inside Captain Bridge database.
-| name | string |  | Name of sprint |
-| project | string |  | Name of JIRA project. |
-| sprint_id | int |  | Identifier of sprint in Jira database. |
-| start_date | date |  | Start date of sprint. |
-| end_date | date |  | End date of sprint. |
-| complete_date | date |  | Date when sprint actually finished. |
-| activated_date | date |  | Date when sprint actually started. |
-| goal | string |  | Goal of sprint.
-| board_names | Array of strings | | List of names of boards of the sprint.
-| board_ids | Array of integers | | List of ids of boards of the sprint.
-| issues | Array of strings | | List of keys of issues of the sprint.
-| jira_internal_id | string | | Identifier of [JIRA](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira)
-| jira | [Object](#JIRA) | | Jira object to which the sprint belongs.
+| Key    | Type |  Description|
+| -------- | ------- |-|
+| internal_id  | string | Unique identifier of sprint inside Captain Bridge database.
+| name | string | Name of sprint |
+| project | string   | Name of JIRA project. |
+| sprint_id | int   | Identifier of sprint in Jira database. |
+| start_date | date   | Start date of sprint. |
+| end_date | date   | End date of sprint. |
+| complete_date | date   | Date when sprint actually finished. |
+| activated_date | date   | Date when sprint actually started. |
+| goal | string |   Goal of sprint.
+| board_names | Array of strings | List of names of boards of the sprint.
+| board_ids | Array of integers | List of ids of boards of the sprint.
+| issues | Array of strings | List of keys of issues of the sprint.
+| jira_internal_id | string | Identifier of [JIRA](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira)
+| jira | [Object](#JIRA) | Jira object to which the sprint belongs.
 
+
+### datasource_jira_issues_public
+Stores information about issues of Atlassian JIRA.
+
+| Key    | Type |  Description|
+| -------- | ------- |-|
+| internal_id  | string | Unique identifier of the issue inside Captain Bridge database.
+| key | string | Key of the issue |
+| summary | string | Summary of the issue |
+| description | string | Description of the issue |
+| project | string   | Name of JIRA project. |
+| created | date   | When the issue was created |
+| updated | date   | When the issue was updated last time |
+| status | [Object](#Issue-status)   | Status of the issue |
+| issue_type | [Object](#Issue-type)   | Type of the issue |
+| assignee | [Object](#Person)   | Assignee of the issue |
+| creator | [Object](#Person)   | Creator of the issue |
+| reporter | [Object](#Person)   | Reporter of the issue |
+| components | List of [Object](#Component)   | List of components of the issue |
+| links | List of [Object](#Link)   | List of links of the issue to another issues|
 
 ## Common data structures
 
 ### JIRA
+
+### Issue status
+
+### Issue type
+
+### Person
+
+### Component
+
+### Link
+
