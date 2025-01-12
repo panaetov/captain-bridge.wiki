@@ -52,6 +52,13 @@ Stores information about issues of Atlassian JIRA.
 ## Common data structures
 
 ### JIRA
+Describes parameters of [JIRA](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira).
+
+| Key    | Type |  Description|
+| -------- | ------- |-|
+| internal_id  | string | Unique identifier of the JIRA inside Captain Bridge database.
+| name  | string | Name of Jira.
+| name  | string | Name of [JIRA](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira).
 
 ### Issue status
 
