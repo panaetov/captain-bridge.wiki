@@ -42,6 +42,12 @@ Stores information about issues of Atlassian JIRA.
 | reporter | [Object](#Person)   | Reporter of the issue |
 | components | List of [Object](#Component)   | List of components of the issue |
 | links | List of [Object](#Link)   | List of links of the issue to another issues|
+| subtasks | List of strings   | Keys of subtasks of the issue|
+| changes | List of [Object](#Changes)   | List of changes |
+| comments | List of [Object](#Comment)   | List of comments |
+| custom_fields | Object   | Custom fields of the issue |
+| jira_internal_id | string | Identifier of [JIRA](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira)
+| jira | [Object](#JIRA) | Jira object to which the sprint belongs.
 
 ## Common data structures
 
@@ -56,4 +62,8 @@ Stores information about issues of Atlassian JIRA.
 ### Component
 
 ### Link
+
+### Change
+
+### Comment
 
