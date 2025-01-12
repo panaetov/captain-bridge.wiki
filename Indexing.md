@@ -1,4 +1,4 @@
-**Captain Bridge** works with copy of data fetched from data sources. Operations over indexed data made in Captain Bridge don't affect original data of data sources.
+**Captain Bridge** works with a copy of data fetched from data sources. Operations made in Captain Bridge don't affect original data of data sources.
 For this, Captain Bridge periodically fetches data from data sources, normalizes it and saves to Mongo database. This procedure is named "indexing". 
 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/indexing.png)
