@@ -7,7 +7,7 @@ We are glad to see you again on the Captain's bridge. Let's look at how everythi
 * [Indexing](https://github.com/panaetov/captain-bridge/wiki/Indexing)
     * [Indexed Data](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data)
 * [Data sources](https://github.com/panaetov/captain-bridge/wiki/Data-sources)
-    * [Jira](https://github.com/panaetov/captain-bridge/wiki/Jira)
+    * [Atlassian Jira](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira)
     * [Gitlab](https://github.com/panaetov/captain-bridge/wiki/Gitlab)
     * [Github](https://github.com/panaetov/captain-bridge/wiki/Github)
     * [Telegram](https://github.com/panaetov/captain-bridge/wiki/Telegram)
