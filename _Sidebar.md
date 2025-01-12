@@ -1,0 +1,1 @@
+* [here](https://github.com/panaetov/captain-bridge/wiki/Indexed-data).
