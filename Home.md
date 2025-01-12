@@ -4,9 +4,9 @@ We are glad to see you again on the Captain's bridge. Let's look at how everythi
 
 * [Getting started](https://github.com/panaetov/captain-bridge/wiki/Getting-started)
 * [Concepts](https://github.com/panaetov/captain-bridge/wiki/Concepts)
+* [Indexing](https://github.com/panaetov/captain-bridge/wiki/Indexing)
+* [Indexed Data](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data)
 * [Data sources](https://github.com/panaetov/captain-bridge/wiki/Data-sources)
-    * [Indexing](https://github.com/panaetov/captain-bridge/wiki/Indexing)
-    * [Indexed Data](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data)
     * [Jira](https://github.com/panaetov/captain-bridge/wiki/Jira)
     * [Gitlab](https://github.com/panaetov/captain-bridge/wiki/Gitlab)
     * [Github](https://github.com/panaetov/captain-bridge/wiki/Github)
