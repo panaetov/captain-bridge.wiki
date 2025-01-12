@@ -58,19 +58,52 @@ Describes parameters of [JIRA](https://github.com/panaetov/captain-bridge/wiki/A
 | -------- | ------- |-|
 | internal_id  | string | Unique identifier of the JIRA inside Captain Bridge database.
 | name  | string | Name of Jira.
-| name  | string | Name of [JIRA](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira).
+| url  | string | URL of Jira.
+| auth_method  | string | Authentication method (`token` or `login + password`).
 
 ### Issue status
+| Key    | Type |  Description|
+| -------- | ------- |-|
+| id  | string | Unique identifier of status.
+| name  | string | Name of status.
+| description  | string | Description of status.
 
 ### Issue type
+ Key    | Type |  Description|
+| -------- | ------- |-|
+| name  | string | Name of status.
+| description  | string | Description of status.
+| subtask  | bool | Flag that the issue is a subtask.
 
 ### Person
+| Key    | Type |  Description|
+| -------- | ------- |-|
+| key  | string | Key of the person, e.g. JIRAUSER96973.
+| name  | string | Name of the person, e.g. panaetov1.
+| email  | string | Email of the person.
+| display_name  | string | Human readable name of the person, e.g. Panaetov Alexey Alexeevich.
+| active  | bool | Flag that the person is active employee.
 
 ### Component
+| Key    | Type |  Description|
+| -------- | ------- |-|
+| id  | string | ID of component.
+| name  | string | Name of component.
 
 ### Link
+| Key    | Type |  Description|
+| -------- | ------- |-|
+| type  | string | Type of link, e.g. "is cloned by".
+| issue  | string | Key of the linked issue.
 
 ### Change
+| Key    | Type |  Description|
+| -------- | ------- |-|
+| type  | string | Type of link, e.g. "is cloned by".
+| issue  | string | Key of the linked issue.
 
 ### Comment
-
+| Key    | Type |  Description|
+| -------- | ------- |-|
+| type  | string | Type of link, e.g. "is cloned by".
+| issue  | string | Key of the linked issue.
