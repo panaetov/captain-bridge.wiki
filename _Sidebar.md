@@ -3,7 +3,7 @@
 * [Indexing](https://github.com/panaetov/captain-bridge/wiki/Indexing)
     * [Indexed Data](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data)
 * [Data sources](https://github.com/panaetov/captain-bridge/wiki/Data-sources)
-    * [Jira](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira)
+    * [Atlassian Jira](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira)
     * [Gitlab](https://github.com/panaetov/captain-bridge/wiki/Gitlab)
     * [Github](https://github.com/panaetov/captain-bridge/wiki/Github)
     * [Telegram](https://github.com/panaetov/captain-bridge/wiki/Telegram)
