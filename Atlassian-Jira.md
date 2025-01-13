@@ -1,4 +1,5 @@
-Jira Data Source is dataset based on information from <a href='https://www.atlassian.com/software/jira'>Attlassian Jira</a>.
+Jira datasource describes a way to indexify data from [Atlassian JIRA](https://www.atlassian.com/software/jira) .
+
 
 To add new Jira account as a new data source enter Data Sources and choose Jira, then create.
 
