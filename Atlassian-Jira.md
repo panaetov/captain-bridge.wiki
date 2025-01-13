@@ -1,22 +1,33 @@
 Jira datasource describes a way to indexify data from [Atlassian JIRA](https://www.atlassian.com/software/jira) .
 
+# List of JIRAs
+Go to `Data sources --> JIRA` section in the main menu.
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira-2.png)
 
-To add new Jira account as a new data source enter Data Sources and choose Jira, then create.
+# How to create
+Click on button _**Create**_ above the list of existing data sources.
 
-Internal ID is an automatic field. 
+After that the form of new metric will be opened. It has the following fields and sections:
 
-Name: custom text field. 
+## Name
+Name of the data source.
 
-URL: add URL of your data source.
+## URL
+URL of the your JIRA interface, e.g. https://jira.your-company.eu/
 
-Authentication method: choose one from the list. Login + Password or Personal token are those which you use to enter directly to your data source. Captain Bridge will use them to enter and collect data from the source.
+## Authentication method
+Choose one from the list. `Login + Password` or `Personal token` are those which you use to enter directly to your instance of [Atlassian JIRA](https://www.atlassian.com/software/jira). Captain Bridge will use them to enter and collect parameters of issues and sprints.
 
-Projects: name of all projects you want Captain Bridge to collect to. Write them down in format equal to how the names of projects are written in data source, one project name per line.
+## Login and Password
+If `Authentication method` is chosen as `Login + password` , then you need to specify login and password of user with sufficient priviledges for reading information about issues and sprints.
 
-Custom fields:
+## Personal Token
+If `Authentication method` is chosen as `Personal Access Token` , then you need to specify access token of user with sufficient priviledges for reading information about issues and sprints.
 
-Indexing tatus is an automatic field.
+## Projects
+Name of all projects you want Captain Bridge to collect information about. One project name per line.
 
-Indexed at is an automatic field.
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira3.png)
 
-Don't forget to save changes before exit.
+## Custom fields
+Captain Bridge [indexes](https://github.com/panaetov/captain-bridge/wiki/Indexing) many of main fields of [issues](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_issues_public). But if you have custom fields o
