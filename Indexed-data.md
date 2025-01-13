@@ -110,7 +110,6 @@ Describes parameters of [JIRA](https://github.com/panaetov/captain-bridge/wiki/A
 ### Comment
 | Key    | Type |  Description|
 | -------- | ------- |-|
-| type  | string | Type of link, e.g. "is cloned by".
-| issue  | string | Key of the linked issue.
+| body  | string | Key of the linked issue.
 | created | date   | When the comment was created |
 | updated | date   | When the issue was updated last time |
