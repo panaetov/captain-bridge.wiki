@@ -32,7 +32,10 @@ Name of all projects you want Captain Bridge to collect information about. One p
 ## Custom fields
 Captain Bridge [indexes](https://github.com/panaetov/captain-bridge/wiki/Indexing) many of main fields of [issues](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_issues_public). But many clients have custom fields for issues. If so, and you want them to be indexed, then specify them in this section.
 
-![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira4.png)
+**Source field** - label of custom field in the interface of [Atlassian JIRA](https://www.atlassian.com/software/jira).
 
-Source field - label of custom field in the interface of [Atlassian JIRA](https://www.atlassian.com/software/jira).
-Target field - key of the field in the field "custom_fields" of [normalized issue](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_issues_public)
+**Target field** - key of the field in the object `custom_fields` of [normalized issue](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_issues_public)
+
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira6.png)
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira4.png)
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira5.png)
