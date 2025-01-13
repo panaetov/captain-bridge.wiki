@@ -1,4 +1,4 @@
-Jira datasource describes a way to indexify data from [Atlassian JIRA](https://www.atlassian.com/software/jira) .
+Jira datasource describes a way to indexify data from [Atlassian JIRA](https://www.atlassian.com/software/jira).
 
 # List of JIRAs
 Go to `Data sources --> JIRA` section in the main menu.
@@ -30,4 +30,9 @@ Name of all projects you want Captain Bridge to collect information about. One p
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira3.png)
 
 ## Custom fields
-Captain Bridge [indexes](https://github.com/panaetov/captain-bridge/wiki/Indexing) many of main fields of [issues](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_issues_public). But if you have custom fields o
+Captain Bridge [indexes](https://github.com/panaetov/captain-bridge/wiki/Indexing) many of main fields of [issues](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_issues_public). But many clients have custom fields for issues. If so, and you want them to be indexed, then specify them in this section.
+
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira4.png)
+
+Source field - label of custom field in the interface of [Atlassian JIRA](https://www.atlassian.com/software/jira).
+Target field - key of the field in the field "custom_fields" of [normalized issue](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_issues_public)
