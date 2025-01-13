@@ -99,11 +99,18 @@ Describes parameters of [JIRA](https://github.com/panaetov/captain-bridge/wiki/A
 ### Change
 | Key    | Type |  Description|
 | -------- | ------- |-|
-| type  | string | Type of link, e.g. "is cloned by".
-| issue  | string | Key of the linked issue.
+| issue  | string | Key of the changed issue.
+| author  | [Object](#Person) | Person who made the change.
+| created  | date | Date when the change was made.
+| field  | string | Field that was changed.
+| value_from_string  | string or null | Value before the change.
+| value_to_string  | string or null | Value after the change.
+
 
 ### Comment
 | Key    | Type |  Description|
 | -------- | ------- |-|
 | type  | string | Type of link, e.g. "is cloned by".
 | issue  | string | Key of the linked issue.
+| created | date   | When the comment was created |
+| updated | date   | When the issue was updated last time |
