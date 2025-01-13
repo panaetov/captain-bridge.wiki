@@ -6,7 +6,7 @@ Go to _**Metrics**_ section in the main menu.
 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-2.png)
 
-# How to create.
+# How to create
 
 Click on button _**Create**_ above the list of existing metrics.
 
