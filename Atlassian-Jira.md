@@ -46,3 +46,11 @@ and add field `Story Points` to the list of custom fields
 Wait 1 minute for indexing is finished. Indexed issue CB-47 will look like
 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira8.png)
+
+## Indexing
+This section shows results of [indexing](https://github.com/panaetov/captain-bridge/wiki/Indexing).
+
+Also, you can manually start indexing click buttons
+* `Indexify JIRA` to indexify only changes from last indexing.
+* `Indexify JIRA [last 3 month]` to indexify all changes for the last 3 months.
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira10.png)
