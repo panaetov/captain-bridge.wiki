@@ -1,14 +1,16 @@
-Plannings is a tool that automatically builds Gantt diagram and tracks overdue of issues assigned to your employees.
+Plannings is a tool that
+1. predicts finish dates of issues,
+2. renders automatic Gantt diagram,
+3. tracks overdue of issues assigned to your employees.
 
 Finish dates of issues are calculated using
 * individual velocity of the employee,
 * complexity of assigned issues,
 * day-offs of the employee.
 
-
-All tasks collected from [data sources](https://github.com/panaetov/captain-bridge/wiki/Data-sources) from a data base in Captains Bridge, so that you may operate these tasks regardless of the main source. Plannings tool allows you to create a timeline of stack of each employee, automatically counts expected deadline for each task depending on employee velocity, task complexity and days off.
-
 ### How to create.
+
+
 You should start from creation of [metric](https://github.com/panaetov/captain-bridge/wiki/Metrics) which counts a velocity of each employee.
 After this metric is ready open Plannings tool and press "create".
 
