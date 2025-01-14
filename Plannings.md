@@ -1,4 +1,4 @@
-Plannings is a tool that
+Planning is a tool that
 1. predicts finish dates of issues,
 2. renders automatic Gantt diagram,
 3. tracks overdue of issues assigned to your employees.
@@ -18,7 +18,8 @@ After that the form of new planning will be opened. You need to fill it properly
 That is the name of planning.
 
 ## Velocity metric
-Reference to [metric](https://github.com/panaetov/captain-bridge/wiki/Metrics)
+Reference to [metric](https://github.com/panaetov/captain-bridge/wiki/Metrics) calculating velocities of employees.
+
 
 You should start from creation of [metric](https://github.com/panaetov/captain-bridge/wiki/Metrics) which counts a velocity of each employee.
 After this metric is ready open Plannings tool and press "create".
