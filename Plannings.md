@@ -8,15 +8,24 @@ Finish dates of issues are calculated using
 * complexity of assigned issues,
 * day-offs of the employee.
 
-### How to create.
+# How to create.
+Click button Create above the list of existing plannings.
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/plannings-3.png)
 
+After that the form of new planning will be opened. You need to fill it properly setting the following fields.
+
+## Name
+That is the name of planning.
+
+## Velocity metric
+Reference to [metric](https://github.com/panaetov/captain-bridge/wiki/Metrics)
 
 You should start from creation of [metric](https://github.com/panaetov/captain-bridge/wiki/Metrics) which counts a velocity of each employee.
 After this metric is ready open Plannings tool and press "create".
 
 Name: custom text field.
 
-Velocity metric: choose your previously created metric which gives you the list of employees you will see in this particular planning and counts velocity of each employee.
+Velocity metric: choose your previously created metric which gives you the list of employees you will see in this particular planning and counts velocity of each Velocity metricemployee.
 
 Velocity period: 
 
