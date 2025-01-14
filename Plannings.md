@@ -1,6 +1,6 @@
 Plannings is a tool that automatically builds Gantt diagram and tracks overdue of issues assigned to your employees.
 
-Finish dates of issues assigned to specific employee are calculated using
+Finish dates of issues are calculated using
 * individual velocity of the employee,
 * complexity of assigned issues,
 * day-offs of the employee.
