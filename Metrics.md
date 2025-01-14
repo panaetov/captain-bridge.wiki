@@ -53,7 +53,7 @@ Name of stage. Name must be unique among other names of stages.
 Stage needs input data. You can specify any quantity of such datasets.
 Input can be
 * mongo collection created by [indexing](https://github.com/panaetov/captain-bridge/wiki/Indexed-data),
-* resulted dataset of another stage of this metric.
+* resulted dataset of another stage of the same metric.
 
 ### Action type
 Action type specify what operation will be applied to input datasets. Action type can be:
