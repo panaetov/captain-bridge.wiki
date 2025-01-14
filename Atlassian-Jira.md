@@ -36,6 +36,13 @@ Captain Bridge [indexes](https://github.com/panaetov/captain-bridge/wiki/Indexin
 
 **Target field** - key of the field in the object `custom_fields` of [normalized issue](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_issues_public)
 
+### Example
+Set field `Story Points` to 12
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira6.png)
-![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira4.png)
-![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira5.png)
+
+and add field `Story Points` to the list of custom fields
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira9.png)
+
+Wait 1 minute for indexing is finished. Indexed issue CB-47 will look like
+
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira8.png)
