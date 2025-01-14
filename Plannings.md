@@ -8,7 +8,7 @@ Finish dates of issues are calculated using
 * complexity of assigned issues,
 * day-offs of employees.
 
-# How to create a Planning.
+# How to create a Planning
 Click button Create above the list of existing plannings.
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/plannings-3.png)
 
@@ -42,31 +42,25 @@ Resulted dataset of metric must be a list of dictionaries with keys `name` and `
 ## Velocity period
 Choose one from the list. This parameters defines variables [datetime_from and datetime_to](https://github.com/panaetov/captain-bridge/wiki/Metrics#variables) used for calcuating [velocity metric](#Velocity-metric).
 
-Viz., `datetime_to` will be always current date and time, `datetime_from` is less by the value of velocity period.
-
- as period between now and now minux velocity period, e.g. 1 month.
-
-```
-datetime_to = date and time at the moment
-
-datetime_from = datetime_to minus Velocity period
-```
+Viz., `datetime_to` will be always current date and time, `datetime_from` is less by the value of velocity period than current date and time.
 
 
-You should start from creation of [metric](https://github.com/panaetov/captain-bridge/wiki/Metrics) which counts a velocity of each employee.
-After this metric is ready open Plannings tool and press "create".
+## Issue size field
+What field of the [indexed issues](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_issues_public) will be used as issue size.
 
-Name: custom text field.
+Usually some kind of storypoints are used. Please, see this [example](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira#example) to find out how to [index](https://github.com/panaetov/captain-bridge/wiki/Indexing) it.
 
-Velocity metric: choose your previously created metric which gives you the list of employees you will see in this particular planning and counts velocity of each Velocity metricemployee.
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/plannings-4.png)
 
-Velocity period: 
+## Default issue size:
+If the planning cannot determine size of the issue, e.g. value specified by `Issue size field` is empty, then this value will be used.
 
-Issue size field:
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/plannings-5.png)
 
-Default issue size:
+## Terminal states
+List of names finished issues.
 
-Terminal state: the name of state which Captains Bridge will collect from data source during indexing process and interpret as a signal to mark a task as done and stop its execution time.  
+will be interpreted as terminal Captains Bridge will collect from data source during indexing process and interpret as a signal to mark a task as done and stop its execution time.  
 
 Assigned issues: after choosing the velocity metric the list of employees from it will be reflected in this section. To each employee you may add tasks which will form a timeline. You can add new tasks, delete them and change places. Each task has such parameters as 
 Key, data source name, status, shirt summary, size, expected finish days amount (counts automatically), overdue (if any, counts automatically), time spent in percents (counts automatically). 
