@@ -1,14 +1,14 @@
-Planning is a tool that
+**Planning** is a tool that
 1. predicts finish dates of issues,
-2. renders automatic Gantt diagram,
+2. renders automatic Gantt chart,
 3. tracks overdue of issues assigned to your employees.
 
 Finish dates of issues are calculated using
-* individual velocity of the employee,
+* individual velocities of employees,
 * complexity of assigned issues,
-* day-offs of the employee.
+* day-offs of employees.
 
-# How to create.
+# How to create a Planning.
 Click button Create above the list of existing plannings.
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/plannings-3.png)
 
@@ -18,7 +18,39 @@ After that the form of new planning will be opened. You need to fill it properly
 That is the name of planning.
 
 ## Velocity metric
-Reference to [metric](https://github.com/panaetov/captain-bridge/wiki/Metrics) calculating velocities of employees.
+Choose [metric](https://github.com/panaetov/captain-bridge/wiki/Metrics) calculating velocities of employees.
+
+Resulted dataset of metric must be a list of dictionaries with keys `name` and `velocity`, e.g.
+
+```
+[
+    {
+        "name": "Employee 1",
+        "velocity": 10
+    },
+    {
+        "name": "Employee 2",
+        "velocity": 5
+    },
+    {
+        "name": "Employee 3",
+        "velocity": 5
+    }
+]
+```
+
+## Velocity period
+Choose one from the list. This parameters defines variables [datetime_from and datetime_to](https://github.com/panaetov/captain-bridge/wiki/Metrics#variables) used for calcuating [velocity metric](#Velocity-metric).
+
+Viz., `datetime_to` will be always current date and time, `datetime_from` is less by the value of velocity period.
+
+ as period between now and now minux velocity period, e.g. 1 month.
+
+```
+datetime_to = date and time at the moment
+
+datetime_from = datetime_to minus Velocity period
+```
 
 
 You should start from creation of [metric](https://github.com/panaetov/captain-bridge/wiki/Metrics) which counts a velocity of each employee.
