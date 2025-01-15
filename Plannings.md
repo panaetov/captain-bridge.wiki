@@ -91,19 +91,19 @@ Progress of the issue (in percent). Progress is recalculated every hour automati
 ### Overdue
 Show how many days the duration of the issue exceeds planned time, which is calculated using issue size and employee's velocity.
 
+## Gantt
+Gantt chart is rendered automatically in accordance with `Assigned issues` tab.
 
-## How progress is calculated
-Every hour Captain Bridge periodic job reads first (not finished) issues assigned to employees. After that,  
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/plannings-7.png)
 
+## Velocities
+Tab shows current velocities of employees as a table according to the [velocity metric](#Velocity-metric).
 
+## Day-offs
+Tabs allows you to create off days (individual or team) which will be taken into account when calculating finish dates of issues.
 
-
-, data source name, status, shirt summary, size, expected finish days amount (counts automatically), overdue (if any, counts automatically), time spent in percents (counts automatically). 
-
-Gant: all your assigned issues schema you'll see on calendar as Gant. You can widen seen period by adding + 2 weeks before or after and then scroll it back and forward. 
-
-Velocities: it is an additional tab to see the velocities of employees as a table.
-
-Day-offs: here you can add and remove personal days-off of each employee or all of them in scope which will be reflected in calendar and affect expected time limits of tasks.
-
-Don't forget to save your planning before exit.
+# How progress is calculated
+Every hour Captain Bridge purpose-built periodic job fetches first not finished issues assigned to every employees. After that, it recalculates progress and overdue of such issues taking into account
+* individual velocities of employees,
+* day-offs,
+* sizes of such issues.
