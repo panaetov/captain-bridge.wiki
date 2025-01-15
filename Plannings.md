@@ -52,7 +52,7 @@ Usually some kind of storypoints are used. Please, see this [example](https://gi
 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/plannings-4.png)
 
-## Default issue size:
+## Default issue size
 If the planning cannot determine size of the issue, e.g. value specified by `Issue size field` is empty, then this value will be used.
 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/plannings-5.png)
