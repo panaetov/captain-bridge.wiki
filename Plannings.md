@@ -64,6 +64,9 @@ List of finish statuses of issues. One status per line.
 After choosing the [velocity metric](#Velocity-metric) the list of employees from it will be reflected in this section.
 To each employee you may assign issues. For each issue there will be calculated the following fields:
 
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/plannings-6.png)
+
+
 ### Key 
 Key of the issue.
 
@@ -88,7 +91,6 @@ Progress of the issue (in percent). Progress is recalculated every hour automati
 ### Overdue
 Show how many days the duration of the issue exceeds planned time, which is calculated using issue size and employee's velocity.
 
-![](https://github.com/panaetov/captain-bridge-wiki/blob/main/plannings-6.png)
 
 ## How progress is calculated
 Every hour Captain Bridge periodic job reads first (not finished) issues assigned to employees. After that,  
