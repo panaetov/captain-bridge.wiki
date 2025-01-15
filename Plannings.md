@@ -55,15 +55,48 @@ Usually some kind of storypoints are used. Please, see this [example](https://gi
 ## Default issue size
 If the planning cannot determine size of the issue, e.g. value specified by `Issue size field` is empty, then this value will be used.
 
+## Terminal states
+List of finish statuses of issues. One status per line.
+
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/plannings-5.png)
 
-## Terminal states
-List of names finished issues.
+## Assigned issues
+After choosing the [velocity metric](#Velocity-metric) the list of employees from it will be reflected in this section.
+To each employee you may assign issues. For each issue there will be calculated the following fields:
 
-will be interpreted as terminal Captains Bridge will collect from data source during indexing process and interpret as a signal to mark a task as done and stop its execution time.  
+### Key 
+Key of the issue.
 
-Assigned issues: after choosing the velocity metric the list of employees from it will be reflected in this section. To each employee you may add tasks which will form a timeline. You can add new tasks, delete them and change places. Each task has such parameters as 
-Key, data source name, status, shirt summary, size, expected finish days amount (counts automatically), overdue (if any, counts automatically), time spent in percents (counts automatically). 
+### Jira
+Datasource [Jira](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira) of the issue.
+
+### Status
+Current status of the issue.
+
+### Summary
+Summary of the issue.
+
+### Size
+Size of the issue calculated using [issue size field](#Issue-size-field) and [Default issue size](#Default-issue-size). 
+
+### Finishes in
+Predicted finish date of the issue.
+
+### Progress
+Progress of the issue (in percent). Progress is recalculated every hour automatically, but you can set it manually any moment.
+
+### Overdue
+Show how many days the duration of the issue exceeds planned time, which is calculated using issue size and employee's velocity.
+
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/plannings-6.png)
+
+## How progress is calculated
+Every hour Captain Bridge periodic job reads first (not finished) issues assigned to employees. After that,  
+
+
+
+
+, data source name, status, shirt summary, size, expected finish days amount (counts automatically), overdue (if any, counts automatically), time spent in percents (counts automatically). 
 
 Gant: all your assigned issues schema you'll see on calendar as Gant. You can widen seen period by adding + 2 weeks before or after and then scroll it back and forward. 
 
