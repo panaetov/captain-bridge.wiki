@@ -42,13 +42,13 @@ Resulted dataset of metric must be a list of dictionaries with keys `name` and `
 ## Velocity period
 Choose one from the list. This parameters defines variables [datetime_from and datetime_to](https://github.com/panaetov/captain-bridge/wiki/Metrics#variables) used for calcuating [velocity metric](#Velocity-metric).
 
-Viz., `datetime_to` will be always current date and time, `datetime_from` is less by the value of velocity period than current date and time.
+Viz., `datetime_to` will always be equal to current date and time, `datetime_from` is less by the value of velocity period than current date and time.
 
 
 ## Issue size field
 What field of the [indexed issues](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_issues_public) will be used as issue size.
 
-Usually some kind of storypoints are used. Please, see this [example](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira#example) to find out how to [index](https://github.com/panaetov/captain-bridge/wiki/Indexing) it.
+Usually custom field `Story points` is used. Please, see this [example](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira#example) to find out how to [index](https://github.com/panaetov/captain-bridge/wiki/Indexing) it.
 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/plannings-4.png)
 
