@@ -14,13 +14,14 @@ Name of the data source.
 URL of the your JIRA interface, e.g. https://jira.your-company.eu/
 
 ## Authentication method
-Choose one from the list. `Login + Password` or `Personal token` are those which you use to enter directly to your instance of [Atlassian JIRA](https://www.atlassian.com/software/jira). Captain Bridge will use them to enter and collect parameters of issues and sprints.
+Specifies how Captain Bridge will be authenticated by [Atlassian JIRA](https://www.atlassian.com/software/jira) during indexing when reading data of issues and sprints.
+Choose one from the list: `Login + Password` or `Personal token`.
 
 ## Login and Password
-If `Authentication method` is chosen as `Login + password` , then you need to specify login and password of user with sufficient priviledges for reading information about issues and sprints.
+If `Authentication method` is `Login + password` , then you need to specify login and password of user with sufficient priviledges for reading information about issues and sprints.
 
 ## Personal Token
-If `Authentication method` is chosen as `Personal Access Token` , then you need to specify access token of user with sufficient priviledges for reading information about issues and sprints.
+If `Authentication method` is `Personal Access Token` , then you need to specify access token of user with sufficient priviledges for reading information about issues and sprints.
 
 ## Projects
 Name of all projects you want Captain Bridge to collect information about. One project name per line.
@@ -28,7 +29,7 @@ Name of all projects you want Captain Bridge to collect information about. One p
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira3.png)
 
 ## Custom fields
-Captain Bridge [indexes](https://github.com/panaetov/captain-bridge/wiki/Indexing) many of main fields of [issues](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_issues_public). But many clients have custom fields for issues. If so, and you want them to be indexed, then specify them in this section.
+Captain Bridge [indexes](https://github.com/panaetov/captain-bridge/wiki/Indexing) many of main fields of [issues](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_issues_public). But many clients create custom fields for issues. If so, and you want them to be indexed, then specify them in this section.
 
 **Source field** - label of custom field in the interface of [Atlassian JIRA](https://www.atlassian.com/software/jira).
 
