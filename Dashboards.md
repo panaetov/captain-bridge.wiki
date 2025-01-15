@@ -14,7 +14,7 @@ Click button Create above the list of existing dashboards.
 After that the form of new dashboard will be opened. You need to fill it properly setting the following fields and sections:
 
 ## Name
-Field Name obviously is a name of dashboard. Name is the only required field, so you may save your dashboard after filling it and continue editing. Name can be changed any moment.
+Defines the name of dashboard. Name is the only required field. Name can be changed any moment.
 
 Name can contain any symbols, but we recommend dividing parts of the name using symbol slash (/) so the final name has the form like `folder_1/folder_2/.../folder_n/name`. If so, dashboards will be grouped by "folders" in the [list](https://github.com/panaetov/captain-bridge/wiki/Dashboards#list-of-dashboards).
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-5.png)
@@ -34,7 +34,7 @@ Define an interval of dates in which you want to see the result.
 
 * `step`
 
-It is an obligatory variable, but it works only for timeseries. Step means distance on the time axis. You should indicate its value in format like 7d (means 7 days), 5m (means 5 month) etc.
+It is an obligatory variable, but it works only for timeseries. Step means distance on the time axis between rendered points. You should indicate its value in format like 7d (means 7 days), 5m (means 5 month) etc.
 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-9.png)
 
@@ -53,18 +53,18 @@ You've done it!
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-13.png)
 
 #### Refreshing
-To rerender all charts and tables in the dashboard you need to manually click on the button "Refresh".
+To rerender all charts and tables in the dashboard you need to manually click the button "Refresh".
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboards-14.png)
 
 #### Switching between chart and table
 
 At the moment metric's result may be presented in form of timeseries chart or table.
-You can switch way of presentation by changing value of dropdown "Metric type".
+You can switch a way of presentation by changing value of dropdown "Metric type".
 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboard-15.png)
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboard-16.png)
 
-Table presentation does not require specific format for metric's result.
+Table presentation does not require specific data contract for metric's result.
 At the same time timeseries chart requires for metric's result to be an array of dictionaries with at least two keys "label" and "value" where "values" are required to be numbers. Example of valid metric's result which can be represented on timeseries chart:
 ```
 [
