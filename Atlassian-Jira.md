@@ -1,5 +1,3 @@
-Jira datasource describes a way to indexify data from [Atlassian JIRA](https://www.atlassian.com/software/jira).
-
 # List of JIRAs
 Go to `Data sources --> JIRA` section in the main menu.
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira-2.png)
