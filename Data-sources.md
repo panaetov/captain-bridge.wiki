@@ -1,4 +1,4 @@
-Data sources are systems in which you team works and which data you may want to use for measuring team performance.
+Data sources are systems which your team uses for the day-to-day works and which data you may want to use for measuring your team performance.
 
 At the moment Captain Bridge can aggregate data from the following systems:
 * [Atlassian Jira](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira)
