@@ -71,7 +71,7 @@ In example bellow stage will filter all issues created during chosen period:
 
 Stage will call specified URL sending input datasets and interpreting response as a resulted dataset.
 
-In example bellow stage will send all filtered issues from previous stage to endpoint using HTTP
+In the example bellow stage will send all filtered issues from previous stage to endpoint using HTTP
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-13.png)
 
 Openapi specification of endpoint:
