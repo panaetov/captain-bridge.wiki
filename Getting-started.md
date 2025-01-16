@@ -1,7 +1,7 @@
 # What is Captain Bridge?
 
 Captain Bridge is a tool for building metrics about performance of your team using data of Jira, Git and many other sources. 
-Additional feature is a planning tool which predicts finish days of issues using personal employee performance and task sizes. 
+Additional feature is a planning tool which represents issues assigned to employees and their progress on Gant chart, predicts finish days of issues using personal employee performance and task sizes. 
 
 So, Captain Bridge does next:
 
