@@ -8,7 +8,7 @@ Go to _**Metrics**_ section in the main menu.
 
 # How to create
 
-Click on button _**Create**_ above the list of existing metrics.
+Click the button _**Create**_ above the list of existing metrics.
 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-5.png)
 
