@@ -41,7 +41,7 @@ Calculation of request can be splited to several stages for simplicity of debugg
 
 Every stage has a name. Stage accepts arbitrary number of input datasets and transforms them to one result dataset.
 
-One of stages must be marked as terminal. Output dataset of terminal stage is a result of metric.
+One of the stages must be marked as terminal. Output dataset of terminal stage becomes a result of this metric.
  
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/stages-principle-2.png)
 
