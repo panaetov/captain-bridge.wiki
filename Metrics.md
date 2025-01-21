@@ -2,13 +2,13 @@ Metrics is a tool for writing complex requests to indexed data which was formed 
 
 # List of metrics
 
-Go to _**Metrics**_ section in the main menu.
+Go to _**Metrics**_ section in the main menu:
 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-2.png)
 
 # How to create
 
-Click the button _**Create**_ above the list of existing metrics.
+Click the button _**Create**_ above the list of existing metrics:
 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-5.png)
 
