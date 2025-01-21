@@ -3,7 +3,7 @@ Go to `Data sources --> JIRA` section in the main menu.
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/jira-2.png)
 
 # How to create
-Click on button _**Create**_ above the list of existing data sources.
+Click the button _**Create**_ above the list of existing data sources.
 
 After that the form of new metric will be opened. It has the following fields and sections:
 
