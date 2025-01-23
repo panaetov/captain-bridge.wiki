@@ -54,16 +54,33 @@ services:
 
   migrations:
     image: cryptolynx/captain-bridge:latest
+    pull_policy: always
     command: migrate
     depends_on:
       - mongo
 
     environment:
+      # Connection string of mongo database.
       - SERVICE_DB_DSN=mongodb://dbuser:dbpassword@mongo:27017
+
+      # Database name in mongo database.
       - SERVICE_DB_NAME=db1
+
+      # Path to CA file.
+      # You can use this variable if TLS is used for connection to mongo database.
+      # For this, CA file must be "injected" to container using volume.  
       - SERVICE_DB_CAFILE=
+
+      # URL of HTTP endpoint returning static CA file.
+      # You can use this variable as an alternative to $SERVICE_DB_CAFILE
+      # if TLS is used for connection to mongo database.
+      # Example: https://s3.cloud.net/myfolder/mongo_root.crt
       - SERVICE_DB_CAFILE_URL=
-      - SERVICE_BASIC_URL="http://server:8000"
+
+      # Base URL of Captain Bridge server.
+      - SERVICE_BASIC_URL="http://server:9000"
+
+      # Logging level (DEBUG, INFO, WARNING, ERROR).
       - SERVICE_LOG_LEVEL=INFO
 
     stdin_open: true
@@ -72,19 +89,35 @@ services:
   server:
     image: cryptolynx/captain-bridge:latest
     command: server
+    pull_policy: always
     depends_on:
       - migrations
 
     ports:
-      - "8000:8000"
+      - "9000:9000"
 
     environment:
-      - SERVICE_SERVER_PORT=8000
+      # Connection string of mongo database.
       - SERVICE_DB_DSN=mongodb://dbuser:dbpassword@mongo:27017
+
+      # Database name in mongo database.
       - SERVICE_DB_NAME=db1
+
+      # Path to CA file.
+      # You can use this variable if TLS is used for connection to mongo database.
+      # For this, CA file must be "injected" to container using volume.  
       - SERVICE_DB_CAFILE=
+
+      # URL of HTTP endpoint returning static CA file.
+      # You can use this variable as an alternative to $SERVICE_DB_CAFILE
+      # if TLS is used for connection to mongo database.
+      # Example: https://s3.cloud.net/myfolder/mongo_root.crt
       - SERVICE_DB_CAFILE_URL=
-      - SERVICE_BASIC_URL="http://server:8000"
+
+      # Base URL of Captain Bridge server.
+      - SERVICE_BASIC_URL="http://server:9000"
+
+      # Logging level (DEBUG, INFO, WARNING, ERROR).
       - SERVICE_LOG_LEVEL=INFO
 
     stdin_open: true
@@ -93,15 +126,32 @@ services:
   index-jira-job:
     image: cryptolynx/captain-bridge:latest
     command: index_jira
+    pull_policy: always
     depends_on:
       - migrations
 
     environment:
+      # Connection string of mongo database.
       - SERVICE_DB_DSN=mongodb://dbuser:dbpassword@mongo:27017
+
+      # Database name in mongo database.
       - SERVICE_DB_NAME=db1
+
+      # Path to CA file.
+      # You can use this variable if TLS is used for connection to mongo database.
+      # For this, CA file must be "injected" to container using volume.  
       - SERVICE_DB_CAFILE=
+
+      # URL of HTTP endpoint returning static CA file.
+      # You can use this variable as an alternative to $SERVICE_DB_CAFILE
+      # if TLS is used for connection to mongo database.
+      # Example: https://s3.cloud.net/myfolder/mongo_root.crt
       - SERVICE_DB_CAFILE_URL=
-      - SERVICE_BASIC_URL="http://server:8000"
+
+      # Base URL of Captain Bridge server.
+      - SERVICE_BASIC_URL="http://server:9000"
+
+      # Logging level (DEBUG, INFO, WARNING, ERROR).
       - SERVICE_LOG_LEVEL=INFO
 
     stdin_open: true
@@ -110,18 +160,34 @@ services:
   planning-job:
     image: cryptolynx/captain-bridge:latest
     command: actualize_plannings
+    pull_policy: always
     depends_on:
       - migrations
 
     environment:
+      # Connection string of mongo database.
       - SERVICE_DB_DSN=mongodb://dbuser:dbpassword@mongo:27017
-      - SERVICE_DB_NAME=db1
-      - SERVICE_DB_CAFILE=
-      - SERVICE_DB_CAFILE_URL=
-      - SERVICE_BASIC_URL="http://server:8000"
-      - SERVICE_LOG_LEVEL=INFO
 
+      # Database name in mongo database.
+      - SERVICE_DB_NAME=db1
+
+      # Path to CA file.
+      # You can use this variable if TLS is used for connection to mongo database.
+      # For this, CA file must be "injected" to container using volume.  
+      - SERVICE_DB_CAFILE=
+
+      # URL of HTTP endpoint returning static CA file.
+      # You can use this variable as an alternative to $SERVICE_DB_CAFILE
+      # if TLS is used for connection to mongo database.
+      # Example: https://s3.cloud.net/myfolder/mongo_root.crt
+      - SERVICE_DB_CAFILE_URL=
+
+      # Base URL of Captain Bridge server.
+      - SERVICE_BASIC_URL="http://server:9000"
+
+      # Logging level (DEBUG, INFO, WARNING, ERROR).
+      - SERVICE_LOG_LEVEL=INFO
     stdin_open: true
     tty: true
 ```
-Then open http://localhost:8000 in your favourite browser.
+Then open http://localhost:9000 in your favourite browser.
