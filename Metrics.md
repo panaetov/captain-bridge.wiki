@@ -26,15 +26,34 @@ Name can contain any symbols, but we recommend dividing parts of the name using 
 
 
 ## Variables
+
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-10.png)
+
 Variables are input parameters of request. You can read their values inside metric queries and make your metrics reusable for different input values.
 
 Variables allow you to create more interactive and dynamic metrics. Instead of hard-coding things like project or teams names in your metric queries, you can use variables in their place.
-
-Variables are displayed as dropdown lists at the top of the dashboard containing metric. These dropdowns make it easy to change the data being displayed in your dashboard.
-
-![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-10.png)
-![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-11.png)
 Metric can have any number of variables. Initially it has two preset variables `datetime_from` and `datetime_to` which will be automatically set to chosen dates if metric is used on dashboard.
+
+Also, variables are displayed as dropdown lists at the top of the [dashboard](https://github.com/panaetov/captain-bridge/wiki/Dashboards#defining-variables) containing metric. These dropdowns make it easy to change the data being displayed in your dashboard.
+
+### How to use variables with [query](#query) action.
+To access the variable `name-of-variable` you may put text `$$name-of-variable` in the body of query. During calculation this text will be replaced with the value of variable `name-of-variable`.
+
+For instance,
+
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-11.png)
+
+### How to use variables with [RPC](#rpc) action.
+Variables' values will be part in json sent with HTTP request. See [openapi specification](#openapi-specification-of-endpoint) of requests.
+
+### How to use variables with [PYTHON](#python) action.
+Variables' values will be available through global SCOPE variable.
+
+```
+for variable_name, variable_value in SCOPE.items():
+    print(f"{variable_name} = {variable_value}")
+```
+
 
 ## Stages
 Calculation of request can be splited to several stages for simplicity of debugging similar to how the aggregation works in mongo ([Aggregation Operations](https://www.mongodb.com/docs/current/aggregation/)).
@@ -74,7 +93,7 @@ Stage will call specified URL sending input datasets and interpreting response a
 In the example bellow stage will send all filtered issues from previous stage to endpoint using HTTP
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-13.png)
 
-Openapi specification of endpoint:
+##### Openapi specification of endpoint:
 
 ```
 openapi: 3.0.0
