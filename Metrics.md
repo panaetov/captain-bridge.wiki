@@ -44,16 +44,16 @@ For instance,
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-11.png)
 
 ### How to use variables with [RPC](#rpc) action.
-Variables' values will be part in json sent with HTTP request. See [openapi specification](#openapi-specification-of-endpoint) of requests.
+Variables' values are sent with HTTP request in json body. See [openapi specification](#openapi-specification-of-endpoint) of requests.
 
 ### How to use variables with [PYTHON](#python) action.
 Variables' values will be available through global SCOPE variable.
 
+For instance, look at how print values of variables:
 ```
 for variable_name, variable_value in SCOPE.items():
     print(f"{variable_name} = {variable_value}")
 ```
-
 
 ## Stages
 Calculation of request can be splited to several stages for simplicity of debugging similar to how the aggregation works in mongo ([Aggregation Operations](https://www.mongodb.com/docs/current/aggregation/)).
