@@ -1,4 +1,4 @@
-Metrics is a tool for writing complex requests to indexed data which was formed during the process of indexing. 
+Metrics is a tool for writing complex requests to indexed data which was formed during the process of [indexing](https://github.com/panaetov/captain-bridge/wiki/Indexing). 
 
 # List of metrics
 
