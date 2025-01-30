@@ -29,6 +29,7 @@
     * [Telegram](https://github.com/panaetov/captain-bridge/wiki/Telegram)
 * [Metrics](https://github.com/panaetov/captain-bridge/wiki/Metrics)
     * [Name](https://github.com/panaetov/captain-bridge/wiki/Metrics#name)
+    * [Terminal stage](https://github.com/panaetov/captain-bridge/wiki/Metrics#terminal-stage)
     * [Variables](https://github.com/panaetov/captain-bridge/wiki/Metrics#variables)
         * [In query action](https://github.com/panaetov/captain-bridge/wiki/Metrics#how-to-use-variables-with-query-action)
         * [In rpc action](https://github.com/panaetov/captain-bridge/wiki/Metrics#how-to-use-variables-with-rpc-action)
