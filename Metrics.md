@@ -25,7 +25,7 @@ Name can contain any symbols, but we recommend dividing parts of the name using 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-9.png)
 
 ## Terminal stage
-Name of the stage of which output dataset becomes a result of this metric.
+Name of the stage of which output becomes a result of this metric.
 
 ## Variables
 
