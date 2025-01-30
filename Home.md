@@ -1,3 +1,73 @@
 ![](https://storage.yandexcloud.net/captain-bridge/home.png)
 
 We are glad to see you again on the Captain's bridge. Let's look at how everything works here.
+
+
+* [Getting started](https://github.com/panaetov/captain-bridge/wiki/Getting-started)
+    * [Terms of use](https://github.com/panaetov/captain-bridge/wiki/Getting-started#terms-of-use)
+    * [Architecture](https://github.com/panaetov/captain-bridge/wiki/Getting-started#architecture)
+
+* [Concepts](https://github.com/panaetov/captain-bridge/wiki/Concepts)
+    * [Datasources](https://github.com/panaetov/captain-bridge/wiki/Concepts#data-sources)
+    * [Metrics](https://github.com/panaetov/captain-bridge/wiki/Concepts#metrics)
+    * [Dashboards](https://github.com/panaetov/captain-bridge/wiki/Concepts#dashboards)
+    * [Plannings](https://github.com/panaetov/captain-bridge/wiki/Concepts#plannings)
+
+* [Indexing](https://github.com/panaetov/captain-bridge/wiki/Indexing)
+    * [Indexed Data](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data)
+        * [Jira sprints](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_sprints_public)
+        * [Jira issues](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_issues_public)
+
+* [Data sources](https://github.com/panaetov/captain-bridge/wiki/Data-sources)
+    * [Atlassian Jira](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira)
+        * [Name](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira#name)
+        * [URL](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira#url)
+        * [Authentication method](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira#authentication-method)
+        * [Login and Password](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira#login-and-password)
+        * [Personal Token](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira#personal-token)
+        * [Projects](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira#projects)
+        * [Custom fields](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira#custom-fields)
+        * [Indexing](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira#indexing)
+
+    * [Gitlab](https://github.com/panaetov/captain-bridge/wiki/Gitlab)
+    * [Github](https://github.com/panaetov/captain-bridge/wiki/Github)
+    * [Telegram](https://github.com/panaetov/captain-bridge/wiki/Telegram)
+* [Metrics](https://github.com/panaetov/captain-bridge/wiki/Metrics)
+    * [Name](https://github.com/panaetov/captain-bridge/wiki/Metrics#name)
+    * [Variables](https://github.com/panaetov/captain-bridge/wiki/Metrics#variables)
+        * [In query action](https://github.com/panaetov/captain-bridge/wiki/Metrics#how-to-use-variables-with-query-action)
+        * [In rpc action](https://github.com/panaetov/captain-bridge/wiki/Metrics#how-to-use-variables-with-rpc-action)
+        * [In python action](https://github.com/panaetov/captain-bridge/wiki/Metrics#how-to-use-variables-with-python-action)
+    * [Stages](https://github.com/panaetov/captain-bridge/wiki/Metrics#stages)
+        * [Name](https://github.com/panaetov/captain-bridge/wiki/Metrics#name-1)
+        * [Inputs](https://github.com/panaetov/captain-bridge/wiki/Metrics#inputs)
+        * [Action type](https://github.com/panaetov/captain-bridge/wiki/Metrics#action-type)
+            * [query](https://github.com/panaetov/captain-bridge/wiki/Metrics#query)
+            * [rpc](https://github.com/panaetov/captain-bridge/wiki/Metrics#rpc)
+                * [openapi](https://github.com/panaetov/captain-bridge/wiki/Metrics#openapi-specification-of-endpoint)
+            * [python](https://github.com/panaetov/captain-bridge/wiki/Metrics#python)
+
+    * [Debug](https://github.com/panaetov/captain-bridge/wiki/Metrics#debug)
+
+* [Dashboards](https://github.com/panaetov/captain-bridge/wiki/Dashboards)
+    * [Name](https://github.com/panaetov/captain-bridge/wiki/Dashboards#name)
+    * [Requirements for charts](https://github.com/panaetov/captain-bridge/wiki/Dashboards#requirements-for-chart-view)
+    * [Metrics](https://github.com/panaetov/captain-bridge/wiki/Dashboards#metrics)
+        * [Defining variables](https://github.com/panaetov/captain-bridge/wiki/Dashboards#defining-variables)
+        * [Adding metrics](https://github.com/panaetov/captain-bridge/wiki/Dashboards#adding-metrics)
+        * [Switching between chart and table](https://github.com/panaetov/captain-bridge/wiki/Dashboards#switching-between-chart-and-table)
+        
+* [Plannings](https://github.com/panaetov/captain-bridge/wiki/Plannings)
+    * Parameters of plannings:
+        * [Name](https://github.com/panaetov/captain-bridge/wiki/Plannings#name)
+        * [Velocity metric](https://github.com/panaetov/captain-bridge/wiki/Plannings#velocity-metric)
+        * [Velocity period](https://github.com/panaetov/captain-bridge/wiki/Plannings#velocity-period)
+        * [Issue size field](https://github.com/panaetov/captain-bridge/wiki/Plannings#issue-size-field)
+        * [Default issue size](https://github.com/panaetov/captain-bridge/wiki/Plannings#default-issue-size)
+        * [Terminal states](https://github.com/panaetov/captain-bridge/wiki/Plannings#terminal-states)
+    * Analytics boards:
+        * [Assigned issues](https://github.com/panaetov/captain-bridge/wiki/Plannings#assigned-issues)
+        * [Gantt](https://github.com/panaetov/captain-bridge/wiki/Plannings#gantt)
+        * [Velocities](https://github.com/panaetov/captain-bridge/wiki/Plannings#velocities)
+        * [Day Offs](https://github.com/panaetov/captain-bridge/wiki/Plannings#day-offs)
+    * [How progress is calculated](https://github.com/panaetov/captain-bridge/wiki/Plannings#how-progress-is-calculated)
