@@ -2,7 +2,6 @@
 
 We are glad to see you again on the Captain's bridge. Let's look at how everything works here.
 
-
 * [Getting started](https://github.com/panaetov/captain-bridge/wiki/Getting-started)
     * [Terms of use](https://github.com/panaetov/captain-bridge/wiki/Getting-started#terms-of-use)
     * [Architecture](https://github.com/panaetov/captain-bridge/wiki/Getting-started#architecture)
@@ -34,6 +33,7 @@ We are glad to see you again on the Captain's bridge. Let's look at how everythi
     * [Telegram](https://github.com/panaetov/captain-bridge/wiki/Telegram)
 * [Metrics](https://github.com/panaetov/captain-bridge/wiki/Metrics)
     * [Name](https://github.com/panaetov/captain-bridge/wiki/Metrics#name)
+    * [Terminal stage](https://github.com/panaetov/captain-bridge/wiki/Metrics#terminal-stage)
     * [Variables](https://github.com/panaetov/captain-bridge/wiki/Metrics#variables)
         * [In query action](https://github.com/panaetov/captain-bridge/wiki/Metrics#how-to-use-variables-with-query-action)
         * [In rpc action](https://github.com/panaetov/captain-bridge/wiki/Metrics#how-to-use-variables-with-rpc-action)
@@ -58,16 +58,14 @@ We are glad to see you again on the Captain's bridge. Let's look at how everythi
         * [Switching between chart and table](https://github.com/panaetov/captain-bridge/wiki/Dashboards#switching-between-chart-and-table)
         
 * [Plannings](https://github.com/panaetov/captain-bridge/wiki/Plannings)
-    * Parameters of plannings:
-        * [Name](https://github.com/panaetov/captain-bridge/wiki/Plannings#name)
-        * [Velocity metric](https://github.com/panaetov/captain-bridge/wiki/Plannings#velocity-metric)
-        * [Velocity period](https://github.com/panaetov/captain-bridge/wiki/Plannings#velocity-period)
-        * [Issue size field](https://github.com/panaetov/captain-bridge/wiki/Plannings#issue-size-field)
-        * [Default issue size](https://github.com/panaetov/captain-bridge/wiki/Plannings#default-issue-size)
-        * [Terminal states](https://github.com/panaetov/captain-bridge/wiki/Plannings#terminal-states)
-    * Analytics boards:
-        * [Assigned issues](https://github.com/panaetov/captain-bridge/wiki/Plannings#assigned-issues)
-        * [Gantt](https://github.com/panaetov/captain-bridge/wiki/Plannings#gantt)
-        * [Velocities](https://github.com/panaetov/captain-bridge/wiki/Plannings#velocities)
-        * [Day Offs](https://github.com/panaetov/captain-bridge/wiki/Plannings#day-offs)
+    * [Name](https://github.com/panaetov/captain-bridge/wiki/Plannings#name)
+    * [Velocity metric](https://github.com/panaetov/captain-bridge/wiki/Plannings#velocity-metric)
+    * [Velocity period](https://github.com/panaetov/captain-bridge/wiki/Plannings#velocity-period)
+    * [Issue size field](https://github.com/panaetov/captain-bridge/wiki/Plannings#issue-size-field)
+    * [Default issue size](https://github.com/panaetov/captain-bridge/wiki/Plannings#default-issue-size)
+    * [Terminal states](https://github.com/panaetov/captain-bridge/wiki/Plannings#terminal-states)
+    * [Assigned issues](https://github.com/panaetov/captain-bridge/wiki/Plannings#assigned-issues)
+    * [Gantt](https://github.com/panaetov/captain-bridge/wiki/Plannings#gantt)
+    * [Velocities](https://github.com/panaetov/captain-bridge/wiki/Plannings#velocities)
+    * [Day Offs](https://github.com/panaetov/captain-bridge/wiki/Plannings#day-offs)
     * [How progress is calculated](https://github.com/panaetov/captain-bridge/wiki/Plannings#how-progress-is-calculated)
