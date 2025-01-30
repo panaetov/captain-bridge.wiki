@@ -103,7 +103,7 @@ Tab shows current velocities of employees as a table according to the [velocity 
 Tabs allows you to create off days (individual or team) which will be taken into account when calculating finish dates of issues.
 
 # How progress is calculated
-Every hour Captain Bridge purpose-built periodic job fetches first not finished issues assigned to every employees. After that, it recalculates progress and overdue of such issues taking into account
+Every hour Captain Bridge purpose-built job periodically recalculates progress and overdue of first not finished issues assigned to every employees. For recalculation it uses:
 * individual velocities of employees,
 * day-offs,
 * sizes of such issues.
