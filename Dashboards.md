@@ -65,6 +65,8 @@ You can switch a way of presentation by changing value of dropdown "Metric type"
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/dashboard-16.png)
 
 Table presentation does not require specific data contract for metric's result.
+
+#### Requirements for chart view
 At the same time timeseries chart requires for metric's result to be an array of dictionaries with at least two keys "label" and "value" where "values" are required to be numbers. Example of valid metric's result which can be represented on timeseries chart:
 ```
 [
