@@ -78,7 +78,7 @@ services:
       - SERVICE_DB_CAFILE_URL=
 
       # Base URL of Captain Bridge server.
-      - SERVICE_BASIC_URL="http://server:9000"
+      - SERVICE_BASIC_URL=http://server:9000
 
       # Logging level (DEBUG, INFO, WARNING, ERROR).
       - SERVICE_LOG_LEVEL=INFO
@@ -115,7 +115,7 @@ services:
       - SERVICE_DB_CAFILE_URL=
 
       # Base URL of Captain Bridge server.
-      - SERVICE_BASIC_URL="http://server:9000"
+      - SERVICE_BASIC_URL=http://server:9000
 
       # Logging level (DEBUG, INFO, WARNING, ERROR).
       - SERVICE_LOG_LEVEL=INFO
@@ -149,7 +149,7 @@ services:
       - SERVICE_DB_CAFILE_URL=
 
       # Base URL of Captain Bridge server.
-      - SERVICE_BASIC_URL="http://server:9000"
+      - SERVICE_BASIC_URL=http://server:9000
 
       # Logging level (DEBUG, INFO, WARNING, ERROR).
       - SERVICE_LOG_LEVEL=INFO
@@ -183,7 +183,7 @@ services:
       - SERVICE_DB_CAFILE_URL=
 
       # Base URL of Captain Bridge server.
-      - SERVICE_BASIC_URL="http://server:9000"
+      - SERVICE_BASIC_URL=http://server:9000
 
       # Logging level (DEBUG, INFO, WARNING, ERROR).
       - SERVICE_LOG_LEVEL=INFO
