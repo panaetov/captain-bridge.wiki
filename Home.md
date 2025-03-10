@@ -6,6 +6,7 @@ We are glad to see you again on the Captain's bridge. Let's look at how everythi
     * [Terms of use](https://github.com/panaetov/captain-bridge/wiki/Getting-started#terms-of-use)
     * [Architecture](https://github.com/panaetov/captain-bridge/wiki/Getting-started#architecture)
     * [How to install](https://github.com/panaetov/captain-bridge/wiki/Getting-started#installation)
+    * [Demo](http://51.250.25.115:9000/#dashboard:656f6c909290484cabc32be3837adb7f)
 
 * [Concepts](https://github.com/panaetov/captain-bridge/wiki/Concepts)
     * [Datasources](https://github.com/panaetov/captain-bridge/wiki/Concepts#data-sources)
