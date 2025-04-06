@@ -2,7 +2,7 @@
 
 ## Collections
 
-### datasource_jira_sprints_public
+### Jira sprints
 Stores information about sprints of Atlassian JIRA.
 
 | Key    | Type |  Description|
@@ -23,7 +23,7 @@ Stores information about sprints of Atlassian JIRA.
 | jira | [Object](#JIRA) | Jira object to which the sprint belongs.
 
 
-### datasource_jira_issues_public
+### Jira issues
 Stores information about issues of Atlassian JIRA.
 
 | Key    | Type |  Description|
