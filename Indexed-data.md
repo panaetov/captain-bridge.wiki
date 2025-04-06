@@ -70,7 +70,13 @@ Stores information about issues of Redmine.
 | journals | List of [Object](#Journal)   | List of changes |
 | status | [Object](#Attribute)   | Status of the issue |
 | due_date | datetime OR NULL | Due Date
-| custom_fields | Object   | Custom fields of the issue |
+| done_ratio | float | Done ratio
+| estimated_hours | integer | Estimated hours
+| spent_hours | integer | Spent hours
+| total_spent_hours | integer | Total spent hours
+| total_estimated_hours | integer | Total estimated hours
+| custom_fields_by_name | Object | Dictionary where custom field's name is a key
+| custom_fields_by_id | Object | Dictionary where custom field's id is a key
 | redmine_internal_id | string | Identifier of [Redmine](https://github.com/panaetov/captain-bridge/wiki/Redmine)
 | redmine | [Object](#Redmnine) | Redmine object to which the sprint belongs.
 
@@ -78,6 +84,16 @@ Stores information about issues of Redmine.
 ## Common data structures
 
 ### JIRA
+Describes parameters of [JIRA](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira).
+
+| Key    | Type |  Description|
+| -------- | ------- |-|
+| internal_id  | string | Unique identifier of the JIRA inside Captain Bridge database.
+| name  | string | Name of Jira.
+| url  | string | URL of Jira.
+| auth_method  | string | Authentication method (`token` or `login + password`).
+
+### Redmine
 Describes parameters of [JIRA](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira).
 
 | Key    | Type |  Description|
@@ -139,3 +155,10 @@ Describes parameters of [JIRA](https://github.com/panaetov/captain-bridge/wiki/A
 | body  | string | Key of the linked issue.
 | created | date   | When the comment was created |
 | updated | date   | When the issue was updated last time |
+
+
+### Attribute
+| Key    | Type |  Description|
+| -------- | ------- |-|
+| id  | string | ID
+| name | string   | Name
