@@ -78,7 +78,7 @@ Stores information about issues of Redmine.
 | custom_fields_by_name | Object | Dictionary where custom field's name is a key
 | custom_fields_by_id | Object | Dictionary where custom field's id is a key
 | redmine_internal_id | string | Identifier of [Redmine](https://github.com/panaetov/captain-bridge/wiki/Redmine)
-| redmine | [Object](#Redmnine) | Redmine object to which the sprint belongs.
+| redmine | [Object](#Redmine) | Redmine object to which the sprint belongs.
 
 
 ## Common data structures
