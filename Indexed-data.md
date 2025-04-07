@@ -75,8 +75,8 @@ Stores information about issues of Redmine.
 | spent_hours | integer | Spent hours
 | total_spent_hours | integer | Total spent hours
 | total_estimated_hours | integer | Total estimated hours
-| custom_fields_by_name | Object | Dictionary where custom field's name is a key
-| custom_fields_by_id | Object | Dictionary where custom field's id is a key
+| custom_fields_by_name | Object | Dictionary of custom fields' values where custom field's name is a key
+| custom_fields_by_id | Object | Dictionary of custom fields' values where custom field's id is a key
 | redmine_internal_id | string | Identifier of [Redmine](https://github.com/panaetov/captain-bridge/wiki/Redmine)
 | redmine | [Object](#Redmine) | Redmine object to which the sprint belongs.
 
