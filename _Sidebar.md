@@ -28,6 +28,7 @@
         * [Indexing](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira#indexing)
 
     * [Redmine](https://github.com/panaetov/captain-bridge/wiki/Redmine)
+        * [Before start](https://github.com/panaetov/captain-bridge/wiki/Redmine#prerequisites)
         * [Name](https://github.com/panaetov/captain-bridge/wiki/Redmine#name)
         * [URL](https://github.com/panaetov/captain-bridge/wiki/Redmine#url)
         * [Authentication method](https://github.com/panaetov/captain-bridge/wiki/Redmine#authentication-method)
