@@ -1,3 +1,11 @@
+# Prerequisites
+Before adding a new data source, please, activate API integration in the settings of your Redmine instance.
+
+For this, go to interface of your Redmine on https://your-redmine-url/settings?tab=api and set up all checkboxes.
+
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/redmine-4.png)
+
+
 # List of Redmines
 Go to `Data sources --> Redmine` section in the main menu.
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/redmine-1.png)
