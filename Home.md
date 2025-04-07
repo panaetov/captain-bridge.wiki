@@ -16,8 +16,9 @@ We are glad to see you again on the Captain's bridge. Let's look at how everythi
 
 * [Indexing](https://github.com/panaetov/captain-bridge/wiki/Indexing)
     * [Indexed Data](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data)
-        * [Jira sprints](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_sprints_public)
-        * [Jira issues](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#datasource_jira_issues_public)
+        * [Jira sprints](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#jira-sprints)
+        * [Jira issues](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#jira-issues)
+        * [Redmine issues](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data#redmine-issues)
 
 * [Data sources](https://github.com/panaetov/captain-bridge/wiki/Data-sources)
     * [Atlassian Jira](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira)
@@ -30,10 +31,21 @@ We are glad to see you again on the Captain's bridge. Let's look at how everythi
         * [Custom fields](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira#custom-fields)
         * [Indexing](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira#indexing)
 
+    * [Redmine](https://github.com/panaetov/captain-bridge/wiki/Redmine)
+        * [Name](https://github.com/panaetov/captain-bridge/wiki/Redmine#name)
+        * [URL](https://github.com/panaetov/captain-bridge/wiki/Redmine#url)
+        * [Authentication method](https://github.com/panaetov/captain-bridge/wiki/Redmine#authentication-method)
+        * [Login and Password](https://github.com/panaetov/captain-bridge/wiki/Redmine#login-and-password)
+        * [Personal Token](https://github.com/panaetov/captain-bridge/wiki/Redmine#personal-token)
+        * [Projects](https://github.com/panaetov/captain-bridge/wiki/Redmine#projects)
+        * [Indexing](https://github.com/panaetov/captain-bridge/wiki/Redmine#indexing)
+
+
     * [Gitlab](https://github.com/panaetov/captain-bridge/wiki/Gitlab)
     * [Github](https://github.com/panaetov/captain-bridge/wiki/Github)
     * [Telegram](https://github.com/panaetov/captain-bridge/wiki/Telegram)
-* [Metrics](https://github.com/panaetov/captain-bridge/wiki/Metrics)
+
+* [Queries](https://github.com/panaetov/captain-bridge/wiki/Metrics)
     * [Name](https://github.com/panaetov/captain-bridge/wiki/Metrics#name)
     * [Terminal stage](https://github.com/panaetov/captain-bridge/wiki/Metrics#terminal-stage)
     * [Variables](https://github.com/panaetov/captain-bridge/wiki/Metrics#variables)
