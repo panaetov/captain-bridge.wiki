@@ -55,16 +55,15 @@ Python code:
 ```print(INPUTS)
 groups = {}
 for issue in INPUTS['issues']:
-	groups.setdefault(issue['tracker'], 0)
-	groups[issue['tracker']] += 1
-    
+    groups.setdefault(issue['tracker'], 0)
+    groups[issue['tracker']] += 1
 
 return [
-	{
-    	"label": tracker,
+    {
+        "label": tracker,
       	"value": qty
     }
-  	for tracker, qty in groups.items()
+    for tracker, qty in groups.items()
 ]
 ```
 
