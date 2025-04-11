@@ -1,4 +1,4 @@
-* [Getting started](https://github.com/panaetov/captain-bridge/wiki/Getting-started)
+* [Introduction](https://github.com/panaetov/captain-bridge/wiki/Introduction)
     * [Terms of use](https://github.com/panaetov/captain-bridge/wiki/Getting-started#terms-of-use)
     * [Architecture](https://github.com/panaetov/captain-bridge/wiki/Getting-started#architecture)
     * [How to install](https://github.com/panaetov/captain-bridge/wiki/Getting-started#installation)
