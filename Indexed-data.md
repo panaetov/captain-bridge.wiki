@@ -55,20 +55,20 @@ Stores information about issues of Redmine.
 | Key    | Type |  Description|
 | -------- | ------- |-|
 | internal_id  | string | Unique identifier of the issue inside Captain Bridge database.
-| id | string | ID of the issue |
+| key | string | ID of the issue |
 | created | date   | When the issue was created |
 | updated | date   | When the issue was updated last time |
 | subject | string | Subject of the issue |
 | description | string | Description of the issue |
-| parent_id | string | ID of parent issue |
+| parent_key | string | ID of parent issue |
 | assigned_to | [Object](#Attribute)   | Assignee of the issue |
-| author | [Object](#Attribute)   | Author of the issue |
-| project | [Object](#Attribute)   | Redmine project |
-| tracker | [Object](#Attribute)   | Tracker |
-| priority | [Object](#Attribute)   | Priority |
-| status | [Object](#Attribute)   | Status of the issue |
+| author | string   | Author of the issue |
+| project | string   | Redmine project |
+| tracker | string   | Tracker |
+| priority | string | Priority |
+| status | string | Status of the issue |
 | journals | List of [Object](#Journal)   | List of changes |
-| status | [Object](#Attribute)   | Status of the issue |
+| status | string  | Status of the issue |
 | due_date | datetime OR NULL | Due Date
 | done_ratio | float | Done ratio
 | estimated_hours | integer | Estimated hours
