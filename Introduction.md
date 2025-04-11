@@ -32,10 +32,53 @@ Query will have two stages:
 First, create stage filtering issues.
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/getting-started-7.png)
 
+Pipeline:
+```
+[
+    {
+        "$match": {
+            "created": {
+                "$gt": "$$datetime_from",
+                "$lte": "$$datetime_to"
+            },
+            "project": "CaptainBridge"
+        }
+    }
+]
+```
+
+
 Then, add stage grouping filtered issues. You can use python code for this for simplicity.
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/getting-started-8-1.png)
 
+Python code:
+```print(INPUTS)
+groups = {}
+for issue in INPUTS['issues']:
+	groups.setdefault(issue['tracker'], 0)
+	groups[issue['tracker']] += 1
+    
+
+return [
+	{
+    	"label": tracker,
+      	"value": qty
+    }
+  	for tracker, qty in groups.items()
+]
+```
+
+Don't forget to save the query.
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/getting-started-9-1.png)
+
+## Create dashboard.
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/getting-started-12.png)
+
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/getting-started-13.png)
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/getting-started-15.png)
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/getting-started-16.png)
+Don't forget to save the dashboard.
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/getting-started-17.png)
 
 # Terms of use
 
@@ -45,7 +88,6 @@ Please see <http://www.gnu.org/licenses/lgpl-3.0.html> for license text.
 Also, there is an enterprise version with a commercial-friendly license and many very useful features.
 
 Please contact https://t.me/alexey_panaetov for purchasing options.
-
 
 
 # Architecture
