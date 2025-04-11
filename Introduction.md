@@ -21,10 +21,21 @@ So, Captain Bridge does next:
 
 ## Create query using Query constructor.
 
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/gettings-started-5.png)
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/getting-started-6.png)
 
+Create simple query returning quantity of create issues grouped by tracker.
+Query will have two stages:
+* Filtering all created issues.
+* Grouping issues by tracker.
 
+First, create stage filtering issues.
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/getting-started-7.png)
 
+Then, add stage grouping filtered issues. You can use python code for this for simplicity.
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/getting-started-8-1.png)
 
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/getting-started-9-1.png)
 
 # Terms of use
 
