@@ -10,15 +10,6 @@ So, Captain Bridge does next:
 * provides charts presenting results of saved queries,
 * provides planning tool predicting when issues will be finished.
 
-# Terms of use
-
-CaptainBridge is an Open Source project licensed under the terms of the LGPLv3 license.
-Please see <http://www.gnu.org/licenses/lgpl-3.0.html> for license text.
-
-Also, there is an enterprise version with a commercial-friendly license and many very useful features.
-
-Please contact https://t.me/alexey_panaetov for purchasing options.
-
 # Getting started
 
 Captain Bridge is a tool for building metrics about performance of your team using data of Jira, Git and many other sources. 
@@ -30,6 +21,18 @@ So, Captain Bridge does next:
 * provides a query costructor over collected data,
 * provides charts presenting results of saved queries,
 * provides planning tool predicting when issues will be finished.
+
+
+# Terms of use
+
+CaptainBridge is an Open Source project licensed under the terms of the LGPLv3 license.
+Please see <http://www.gnu.org/licenses/lgpl-3.0.html> for license text.
+
+Also, there is an enterprise version with a commercial-friendly license and many very useful features.
+
+Please contact https://t.me/alexey_panaetov for purchasing options.
+
+
 
 # Architecture
 
