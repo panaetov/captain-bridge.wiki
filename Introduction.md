@@ -19,6 +19,17 @@ Also, there is an enterprise version with a commercial-friendly license and many
 
 Please contact https://t.me/alexey_panaetov for purchasing options.
 
+# Getting started
+
+Captain Bridge is a tool for building metrics about performance of your team using data of Jira, Git and many other sources. 
+Additional feature is a planning tool which represents issues assigned to employees and their progress on Gant chart, predicts finish days of issues using personal employee performance and task sizes. 
+
+So, Captain Bridge does next:
+
+* collects data of sources into its database with purpose-built periodic jobs,
+* provides a query costructor over collected data,
+* provides charts presenting results of saved queries,
+* provides planning tool predicting when issues will be finished.
 
 # Architecture
 
