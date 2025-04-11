@@ -2,12 +2,14 @@
 
 We are glad to see you again on the Captain's bridge. Let's look at how everything works here.
 
-* [Getting started](https://github.com/panaetov/captain-bridge/wiki/Getting-started)
-    * [Terms of use](https://github.com/panaetov/captain-bridge/wiki/Getting-started#terms-of-use)
-    * [Architecture](https://github.com/panaetov/captain-bridge/wiki/Getting-started#architecture)
+* [Getting-started](https://github.com/panaetov/captain-bridge/wiki/Getting-started)
+    * [Hello world](https://github.com/panaetov/captain-bridge/wiki/Getting-started#hello-world)
     * [How to install](https://github.com/panaetov/captain-bridge/wiki/Getting-started#installation)
     * [Demo](http://51.250.25.115:9000/#dashboard:656f6c909290484cabc32be3837adb7f)
-
+    * [Architecture](https://github.com/panaetov/captain-bridge/wiki/Getting-started#architecture)
+    * [Terms of use](https://github.com/panaetov/captain-bridge/wiki/Getting-started#terms-of-use)
+    
+    
 * [Concepts](https://github.com/panaetov/captain-bridge/wiki/Concepts)
     * [Datasources](https://github.com/panaetov/captain-bridge/wiki/Concepts#data-sources)
     * [Metrics](https://github.com/panaetov/captain-bridge/wiki/Concepts#metrics)
@@ -32,6 +34,7 @@ We are glad to see you again on the Captain's bridge. Let's look at how everythi
         * [Indexing](https://github.com/panaetov/captain-bridge/wiki/Atlassian-Jira#indexing)
 
     * [Redmine](https://github.com/panaetov/captain-bridge/wiki/Redmine)
+        * [Before start](https://github.com/panaetov/captain-bridge/wiki/Redmine#prerequisites)
         * [Name](https://github.com/panaetov/captain-bridge/wiki/Redmine#name)
         * [URL](https://github.com/panaetov/captain-bridge/wiki/Redmine#url)
         * [Authentication method](https://github.com/panaetov/captain-bridge/wiki/Redmine#authentication-method)
