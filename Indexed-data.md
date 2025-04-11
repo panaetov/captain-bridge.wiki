@@ -61,7 +61,7 @@ Stores information about issues of Redmine.
 | subject | string | Subject of the issue |
 | description | string | Description of the issue |
 | parent_key | string | ID of parent issue |
-| assigned_to | [Object](#Attribute)   | Assignee of the issue |
+| assigned_to | string | Assignee of the issue |
 | author | string   | Author of the issue |
 | project | string   | Redmine project |
 | tracker | string   | Tracker |
