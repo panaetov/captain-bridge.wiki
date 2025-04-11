@@ -10,7 +10,7 @@ So, Captain Bridge does next:
 * provides charts presenting results of saved queries,
 * provides planning tool predicting when issues will be finished.
 
-# Getting started
+# Hello world
 
 ## Configure a datasource
 
