@@ -1,7 +1,7 @@
 # What is Captain Bridge?
 
-Captain Bridge is a tool for quering your team activities using data of Jira, Git and many other sources. 
-Our powerful query builder allows building queries using Python, SQL or mongo syntax. 
+Captain Bridge is a tool for quering your team activities using data of **Jira, Git, Redmine and many other sources**. 
+Our powerful **query builder** allows building queries using Python, SQL or mongo syntax. 
 
 Additional feature is a planning tool which represents issues assigned to employees and their progress on Gant chart, predicts finish days of issues using personal employee performance and task sizes. 
 
