@@ -226,6 +226,40 @@ services:
     stdin_open: true
     tty: true
 
+  index-gitlab-job:
+    image: cryptolynx/captain-bridge:latest
+    command: index_gitlab
+    pull_policy: always
+    depends_on:
+      - migrations
+
+    environment:
+      # Connection string of mongo database.
+      - SERVICE_DB_DSN=mongodb://dbuser:dbpassword@mongo:27017
+
+      # Database name in mongo database.
+      - SERVICE_DB_NAME=db1
+
+      # Path to CA file.
+      # You can use this variable if TLS is used for connection to mongo database.
+      # For this, CA file must be "injected" to container using volume.  
+      - SERVICE_DB_CAFILE=
+
+      # URL of HTTP endpoint returning static CA file.
+      # You can use this variable as an alternative to $SERVICE_DB_CAFILE
+      # if TLS is used for connection to mongo database.
+      # Example: https://s3.cloud.net/myfolder/mongo_root.crt
+      - SERVICE_DB_CAFILE_URL=
+
+      # Base URL of Captain Bridge server.
+      - SERVICE_BASIC_URL=http://server:9000
+
+      # Logging level (DEBUG, INFO, WARNING, ERROR).
+      - SERVICE_LOG_LEVEL=INFO
+
+    stdin_open: true
+    tty: true
+
   index-redmine-job:
     image: cryptolynx/captain-bridge:latest
     command: index_redmine
