@@ -93,7 +93,7 @@ Please contact https://t.me/alexey_panaetov for purchasing options.
 
 # Architecture
 
-![](https://storage.yandexcloud.net/captain-bridge/architecture3.png)
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/architecture.png)
 
 ### Server
 Backend of the service.
