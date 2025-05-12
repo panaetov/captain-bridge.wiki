@@ -1,4 +1,4 @@
-Metrics is a tool for writing complex requests to [indexed data](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data) which was formed during the process of [indexing](https://github.com/panaetov/captain-bridge/wiki/Indexing). 
+Queries is a tool for writing complex requests to [indexed data](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data) which was formed during the process of [indexing](https://github.com/panaetov/captain-bridge/wiki/Indexing). 
 
 # List of queries
 
@@ -8,16 +8,13 @@ Go to _**Query builder**_ section in the main menu:
 
 # How to create
 
-Click the button _**Create**_ above the list of existing metrics:
-
-![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-5.png)
-
+Click the button _**Create**_ above the list of existing queries:
 After that the form of new metric will be opened. You need to fill it properly setting the following fields.
 
 ## Name
 Defines the name of the metric.
 
-Name can contain any symbols, but we recommend dividing parts of the name using symbol **slash (/)** so the final name has the form like `folder_1/folder_2/.../folder_n/name`. If you do this, metrics will be grouped by "folders" in the [list](#list-of-metrics).
+Name can contain any symbols, but we recommend dividing parts of the name using symbol **slash (/)** so the final name has the form like `folder_1/folder_2/.../folder_n/name`. If you do this, queries will be grouped by "folders" in the [list](#list-of-queries).
 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-6.png)
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-7.png)
@@ -31,9 +28,9 @@ Name of the stage of which output becomes a result of this metric.
 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-10.png)
 
-Variables are input parameters of request. You can read their values inside metric queries and make your metrics reusable for different input values.
+Variables are input parameters of request. You can read their values inside metric queries and make your query reusable for different input values.
 
-Variables allow you to create more interactive and dynamic metrics. Instead of hard-coding things like project or teams names in your metric queries, you can use variables in their place.
+Variables allow you to create more interactive and dynamic queries. Instead of hard-coding things like project or teams names in your metric queries, you can use variables in their place.
 Metric can have any number of variables. Initially it has two preset variables `datetime_from` and `datetime_to` which will be automatically set to chosen dates if metric is used on dashboard.
 
 Also, variables are displayed as dropdown lists at the top of the [dashboard](https://github.com/panaetov/captain-bridge/wiki/Dashboards#defining-variables) containing metric. These dropdowns make it easy to change the data being displayed in your dashboard.
@@ -155,4 +152,3 @@ Button "Show result of this stage" prints logs and result of opened stage so you
 
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-15.png)
 ![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-17.png)
-
