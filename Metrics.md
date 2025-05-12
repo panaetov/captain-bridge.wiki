@@ -1,10 +1,10 @@
 Metrics is a tool for writing complex requests to [indexed data](https://github.com/panaetov/captain-bridge/wiki/Indexed-Data) which was formed during the process of [indexing](https://github.com/panaetov/captain-bridge/wiki/Indexing). 
 
-# List of metrics
+# List of queries
 
-Go to _**Metrics**_ section in the main menu:
+Go to _**Query builder**_ section in the main menu:
 
-![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-2.png)
+![](https://github.com/panaetov/captain-bridge-wiki/blob/main/metrics-10.png)
 
 # How to create
 
